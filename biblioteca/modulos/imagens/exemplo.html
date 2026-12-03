@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exemplo técnico — imagens responsivas</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../esqueleto/style.css">
+  <style>
+    pre { overflow-x: auto; padding: var(--espaco-2); background: var(--cor-superficie); border-radius: var(--raio); font-size: var(--texto-sm); }
+  </style>
+</head>
+<body>
+  <main class="container container--texto secao pilha">
+    <h1>Imagens responsivas</h1>
+    <p>Exemplo técnico. Os padrões abaixo evitam saltos de layout (width/height), servem formatos modernos com reserva e carregam a imagem principal primeiro.</p>
+
+    <h2>1. Imagem principal (acima da dobra)</h2>
+    <pre tabindex="0"><code>&lt;!-- no &lt;head&gt;: --&gt;
+&lt;link rel="preload" as="image" href="img/hero-800.webp" fetchpriority="high"
+      imagesrcset="img/hero-480.webp 480w, img/hero-800.webp 800w, img/hero-1280.webp 1280w"
+      imagesizes="100vw"&gt;
+
+&lt;!-- no corpo: --&gt;
+&lt;picture&gt;
+  &lt;source type="image/avif" srcset="img/hero-480.avif 480w, img/hero-800.avif 800w, img/hero-1280.avif 1280w" sizes="100vw"&gt;
+  &lt;source type="image/webp" srcset="img/hero-480.webp 480w, img/hero-800.webp 800w, img/hero-1280.webp 1280w" sizes="100vw"&gt;
+  &lt;img src="img/hero-800.jpg" width="1280" height="720" alt="Descrição objetiva da imagem"
+       fetchpriority="high" decoding="async"&gt;
+&lt;/picture&gt;</code></pre>
+
+    <h2>2. Imagens abaixo da dobra</h2>
+    <pre tabindex="0"><code>&lt;img src="img/prova-800.webp" width="800" height="600" alt="..."
+     loading="lazy" decoding="async"
+     srcset="img/prova-400.webp 400w, img/prova-800.webp 800w" sizes="(min-width: 64em) 33vw, 100vw"&gt;</code></pre>
+
+    <h2>3. Proporção fixa sem distorcer</h2>
+    <p>A classe <code>.img-cobre</code> do esqueleto mantém a proporção definida em <code>--proporcao</code>:</p>
+    <img class="img-cobre" style="--proporcao: 4/3"
+         width="800" height="600" alt="Marcador de exemplo (SVG embutido)" loading="lazy"
+         src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect width='800' height='600' fill='%23e4e4e7'/%3E%3Cpath d='M0 600 L300 250 L480 430 L600 330 L800 600Z' fill='%23a1a1aa'/%3E%3C/svg%3E">
+
+    <h2>Regras</h2>
+    <ul>
+      <li>Sempre <code>width</code> e <code>height</code> reais (o CSS já faz <code>height: auto</code>).</li>
+      <li><code>loading="lazy"</code> só abaixo da dobra; a imagem principal usa <code>fetchpriority="high"</code>.</li>
+      <li><code>alt</code> descritivo; vazio (<code>alt=""</code>) apenas em imagens puramente decorativas.</li>
+      <li>Nada de imagem de texto para o conteúdo importante: o texto da copy deve ser texto.</li>
+    </ul>
+  </main>
+</body>
+</html>

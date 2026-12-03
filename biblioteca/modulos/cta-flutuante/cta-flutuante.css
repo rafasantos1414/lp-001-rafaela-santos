@@ -1,0 +1,38 @@
+/* ===== módulo: cta-flutuante =====
+   Barra de CTA fixa na base da tela. Aparece depois que o visitante passa
+   pela seção indicada em data-mostrar-apos e some quando o CTA "de verdade"
+   (data-ocultar-em) está visível. Sem JS, a barra fica sempre visível.
+   Variante .cta-flutuante--mobile: só em telas pequenas.
+   Ajustes: --cta-flutuante-bg, --cta-flutuante-sombra
+   Combina com o módulo botoes (use <a class="botao">). */
+
+.cta-flutuante {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+  display: flex; justify-content: center;
+  padding: 0.75rem var(--gutter, 1rem) calc(0.75rem + env(safe-area-inset-bottom));
+  background: var(--cta-flutuante-bg, var(--cor-fundo, #fff));
+  box-shadow: var(--cta-flutuante-sombra, 0 -0.5rem 1.5rem rgb(0 0 0 / 0.12));
+}
+.cta-flutuante > * { width: min(100%, 28rem); }
+
+/* Com JS: começa escondida e entra/sai com animação */
+.cta-flutuante[data-pronto] {
+  transform: translateY(110%);
+  visibility: hidden;
+  transition: transform var(--duracao, 0.25s) var(--ease, ease), visibility 0s linear var(--duracao, 0.25s);
+}
+.cta-flutuante[data-pronto].visivel {
+  transform: none;
+  visibility: visible;
+  transition-delay: 0s;
+}
+/* Evita que a barra cubra o rodapé da página */
+body.tem-cta-flutuante { padding-bottom: var(--altura-cta, 0px); }
+
+@media (min-width: 48em) {
+  .cta-flutuante--mobile { display: none; }
+  body.tem-cta-flutuante--mobile { padding-bottom: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cta-flutuante[data-pronto] { transition: none; }
+}

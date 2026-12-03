@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exemplo técnico — FAQ expansível</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../esqueleto/style.css">
+  <link rel="stylesheet" href="faq.css">
+</head>
+<body>
+  <main class="container container--texto secao">
+    <h1>FAQ expansível</h1>
+    <p>Exemplo técnico, sem JavaScript. Abra com clique, Enter ou Espaço.</p>
+
+    <section class="faq" aria-labelledby="faq-titulo">
+      <h2 id="faq-titulo">Perguntas frequentes</h2>
+      <details class="faq__item" name="faq" open>
+        <summary>Pergunta de exemplo 1?</summary>
+        <div class="faq__resposta"><p>Resposta de exemplo. Substitua pela copy do cliente, sem alterar o texto.</p></div>
+      </details>
+      <details class="faq__item" name="faq">
+        <summary>Pergunta de exemplo 2?</summary>
+        <div class="faq__resposta"><p>Outra resposta de exemplo.</p></div>
+      </details>
+      <details class="faq__item" name="faq">
+        <summary>Pergunta de exemplo 3?</summary>
+        <div class="faq__resposta"><p>Mais uma resposta de exemplo.</p></div>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

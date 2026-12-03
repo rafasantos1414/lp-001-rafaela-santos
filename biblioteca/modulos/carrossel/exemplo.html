@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exemplo técnico — carrossel</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../esqueleto/style.css">
+  <link rel="stylesheet" href="carrossel.css">
+  <style>
+    .demo { background: var(--cor-superficie); border: 1px solid var(--cor-borda); border-radius: var(--raio); padding: var(--espaco-3); min-height: 8rem; }
+  </style>
+</head>
+<body>
+  <main class="container secao pilha">
+    <h1>Carrossel responsivo</h1>
+    <p>Exemplo técnico. Arraste, use as setas do teclado com o carrossel em foco, ou os botões.</p>
+
+    <section class="carrossel" data-carrossel aria-roledescription="carrossel" aria-label="Exemplo de itens">
+      <ul class="carrossel__faixa" tabindex="0" aria-label="Itens do carrossel">
+        <li class="carrossel__item"><div class="demo">Item 1</div></li>
+        <li class="carrossel__item"><div class="demo">Item 2</div></li>
+        <li class="carrossel__item"><div class="demo">Item 3</div></li>
+        <li class="carrossel__item"><div class="demo">Item 4</div></li>
+        <li class="carrossel__item"><div class="demo">Item 5</div></li>
+        <li class="carrossel__item"><div class="demo">Item 6</div></li>
+        <li class="carrossel__item"><div class="demo">Item 7</div></li>
+      </ul>
+      <div class="carrossel__controles">
+        <button class="carrossel__btn" type="button" data-carrossel-anterior aria-label="Anterior">←</button>
+        <div class="carrossel__pontos"></div>
+        <button class="carrossel__btn" type="button" data-carrossel-proximo aria-label="Próximo">→</button>
+      </div>
+    </section>
+  </main>
+  <script src="carrossel.js" defer></script>
+</body>
+</html>

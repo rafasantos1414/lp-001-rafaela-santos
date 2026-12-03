@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exemplo técnico — fundamentos do esqueleto</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../esqueleto/style.css">
+  <style>
+    .caixa { background: var(--cor-superficie); border: 1px solid var(--cor-borda); border-radius: var(--raio); padding: var(--espaco-2); }
+    .escala > * { margin: 0; }
+  </style>
+</head>
+<body>
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+  <main id="conteudo" class="container secao pilha" style="--espaco-pilha: var(--espaco-4)">
+    <h1>Fundamentos do esqueleto</h1>
+    <p>Exemplo técnico do que já vem em <code>biblioteca/esqueleto/style.css</code>: tokens, tipografia fluida, containers, grid e flex. Redimensione a janela.</p>
+
+    <section class="pilha" aria-labelledby="t">
+      <h2 id="t">Tipografia fluida</h2>
+      <div class="escala pilha" style="--espaco-pilha: .5rem">
+        <p style="font-size: var(--texto-3xl); line-height: 1.1">texto-3xl</p>
+        <p style="font-size: var(--texto-2xl)">texto-2xl</p>
+        <p style="font-size: var(--texto-xl)">texto-xl</p>
+        <p style="font-size: var(--texto-lg)">texto-lg</p>
+        <p style="font-size: var(--texto-base)">texto-base</p>
+        <p style="font-size: var(--texto-sm)">texto-sm</p>
+      </div>
+    </section>
+
+    <section class="pilha" aria-labelledby="g">
+      <h2 id="g">Grid que se reorganiza</h2>
+      <div class="grid" style="--min: 10rem">
+        <div class="caixa">1</div><div class="caixa">2</div><div class="caixa">3</div><div class="caixa">4</div>
+      </div>
+    </section>
+
+    <section class="pilha" aria-labelledby="f">
+      <h2 id="f">Flex com quebra</h2>
+      <div class="flex">
+        <div class="caixa">A</div><div class="caixa">B</div><div class="caixa">C</div>
+      </div>
+    </section>
+
+    <section class="container--texto" style="margin-inline: 0" aria-labelledby="c">
+      <h2 id="c">Container de texto</h2>
+      <p>Largura de leitura confortável (<code>--largura-texto</code>), com o texto balanceado em títulos e sem linhas órfãs em parágrafos.</p>
+    </section>
+  </main>
+</body>
+</html>

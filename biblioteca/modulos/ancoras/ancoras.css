@@ -1,0 +1,19 @@
+/* ===== módulo: ancoras =====
+   Navegação por âncoras com rolagem suave e compensação do cabeçalho fixo.
+   Uso: <a href="#oferta">Ver oferta</a> ... <section id="oferta">
+   Ajuste: --altura-cabecalho (altura do cabeçalho fixo, se houver).
+   O JS (opcional) marca o link da seção visível com aria-current="true";
+   estilize com  .nav-ancoras a[aria-current="true"] { ... } */
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+[id] { scroll-margin-top: var(--altura-cabecalho, 1rem); }
+
+/* Cabeçalho fixo opcional. Sem visual definido: aplique cores/sombra na página. */
+.cabecalho-fixo {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--cor-fundo, #fff);
+}
+.nav-ancoras a { transition: color var(--duracao, 0.25s) var(--ease, ease), opacity var(--duracao, 0.25s) var(--ease, ease); }
+.nav-ancoras a[aria-current="true"] { font-weight: 700; }

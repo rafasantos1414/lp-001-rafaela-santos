@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exemplo técnico — CTA flutuante</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../esqueleto/style.css">
+  <link rel="stylesheet" href="../botoes/botoes.css">
+  <link rel="stylesheet" href="cta-flutuante.css">
+  <style>.bloco { min-height: 100vh; }</style>
+</head>
+<body>
+  <main class="container">
+    <section class="bloco" id="inicio"><h1>CTA flutuante</h1><p>Exemplo técnico. Role: a barra aparece ao sair desta seção e some junto da seção final.</p></section>
+    <section class="bloco" id="meio" style="min-height: 200vh"><h2>Conteúdo</h2></section>
+    <section class="bloco" id="oferta"><h2>Seção final com o CTA principal</h2><a class="botao" href="#">CTA principal</a></section>
+  </main>
+
+  <div class="cta-flutuante" data-cta-flutuante data-mostrar-apos="#inicio" data-ocultar-em="#oferta">
+    <a class="botao" href="#oferta">Quero aproveitar</a>
+  </div>
+  <script src="cta-flutuante.js" defer></script>
+</body>
+</html>

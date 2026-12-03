@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exemplo técnico — botões e microinterações</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../esqueleto/style.css">
+  <link rel="stylesheet" href="botoes.css">
+  <style>
+    .demo { background: var(--cor-superficie); border: 1px solid var(--cor-borda); border-radius: var(--raio); padding: var(--espaco-3); }
+  </style>
+</head>
+<body>
+  <main class="container secao pilha">
+    <h1>Botões e microinterações</h1>
+    <p>Exemplo técnico. Passe o mouse, use a tecla Tab e clique e segure para ver hover, foco e estado pressionado.</p>
+
+    <div class="flex">
+      <a class="botao" href="#">Padrão</a>
+      <a class="botao" data-efeito="brilho" href="#">Brilho</a>
+      <a class="botao" data-efeito="preencher" href="#" style="--botao-hover-bg: #2563eb">Preencher</a>
+      <a class="botao" data-efeito="pulsar" href="#">Pulsar</a>
+      <a class="botao botao--contorno" href="#">Contorno</a>
+      <a class="botao botao--grande" href="#">Grande</a>
+      <button class="botao" type="button" disabled>Desabilitado</button>
+    </div>
+
+    <p>Texto com um <a class="link-animado" href="#">link animado</a> no meio da frase.</p>
+
+    <div class="grid" style="--min: 12rem">
+      <div class="demo elevar" tabindex="0">Card que sobe</div>
+      <div class="demo elevar" tabindex="0">Card que sobe</div>
+      <div class="demo elevar" tabindex="0">Card que sobe</div>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,103 @@
+/* ===== módulo: botoes =====
+   Botões e links com estados de hover, foco, ativo/pressionado e transições.
+   Não impõe visual: cores, raio e sombra vêm das variáveis da página.
+   Uso:   <a class="botao" href="...">Quero comprar</a>
+   Efeito de hover (escolha um): data-efeito="brilho" | "preencher" | "pulsar"
+   Variantes: .botao--contorno  .botao--grande
+   Ajustes: --botao-bg  --botao-cor  --botao-hover-bg  --botao-borda
+   Também: .link-animado (sublinhado que cresce) e .elevar (card que sobe no hover).
+   Não precisa de JavaScript. */
+
+.botao {
+  --_bg: var(--botao-bg, var(--cor-primaria, #18181b));
+  --_cor: var(--botao-cor, var(--cor-primaria-contraste, #fff));
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  min-height: 2.75rem;            /* alvo de toque confortável */
+  padding: 0.85em 1.6em;
+  border: 2px solid var(--botao-borda, var(--_bg));
+  border-radius: var(--raio, 0.5rem);
+  background: var(--_bg);
+  color: var(--_cor);
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transition:
+    transform var(--duracao, 0.25s) var(--ease, ease),
+    box-shadow var(--duracao, 0.25s) var(--ease, ease),
+    background-color var(--duracao, 0.25s) var(--ease, ease),
+    color var(--duracao, 0.25s) var(--ease, ease),
+    border-color var(--duracao, 0.25s) var(--ease, ease);
+}
+.botao--grande { min-height: 3.5rem; padding: 1em 2.2em; font-size: 1.125em; }
+.botao--contorno { --_bg: transparent; --_cor: var(--botao-cor, var(--cor-primaria, #18181b)); --botao-borda: currentColor; }
+
+/* Hover só em dispositivos com mouse (evita "hover preso" no celular) */
+@media (hover: hover) {
+  .botao:hover { transform: translateY(-2px); box-shadow: var(--sombra, 0 0.5rem 1.5rem rgb(0 0 0 / 0.18)); filter: brightness(1.08); }
+}
+/* Pressionado: vale também para toque */
+.botao:active { transform: translateY(0) scale(0.97); box-shadow: none; filter: brightness(0.95); transition-duration: 0.08s; }
+.botao:focus-visible { outline: 3px solid var(--cor-foco, #2563eb); outline-offset: 3px; }
+.botao[aria-disabled="true"], .botao:disabled { opacity: 0.55; pointer-events: none; box-shadow: none; }
+
+/* Efeito: brilho que atravessa o botão */
+.botao[data-efeito="brilho"]::after {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / 0.45) 50%, transparent 65%);
+  transform: translateX(-120%);
+}
+@media (hover: hover) {
+  .botao[data-efeito="brilho"]:hover::after { transform: translateX(120%); transition: transform 0.7s var(--ease, ease); }
+}
+
+/* Efeito: cor que preenche da esquerda para a direita */
+.botao[data-efeito="preencher"]::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: var(--botao-hover-bg, var(--cor-destaque, #000));
+  transform: scaleX(0); transform-origin: left;
+  transition: transform var(--duracao, 0.25s) var(--ease, ease);
+}
+@media (hover: hover) {
+  .botao[data-efeito="preencher"]:hover::before { transform: scaleX(1); }
+  .botao[data-efeito="preencher"]:hover { filter: none; }
+}
+.botao[data-efeito="preencher"]:focus-visible::before { transform: scaleX(1); }
+
+/* Efeito: pulso suave para chamar atenção (use em no máximo um botão da tela) */
+.botao[data-efeito="pulsar"] { animation: botao-pulso 2.4s ease-out infinite; }
+.botao[data-efeito="pulsar"]:hover, .botao[data-efeito="pulsar"]:active { animation: none; }
+@keyframes botao-pulso {
+  0%   { box-shadow: 0 0 0 0 color-mix(in srgb, var(--_bg) 55%, transparent); }
+  70%  { box-shadow: 0 0 0 1rem transparent; }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+
+/* Link com sublinhado animado */
+.link-animado {
+  text-decoration: none;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 2px no-repeat;
+  transition: background-size var(--duracao, 0.25s) var(--ease, ease), color var(--duracao, 0.25s) var(--ease, ease);
+}
+@media (hover: hover) { .link-animado:hover { background-size: 100% 2px; } }
+.link-animado:focus-visible { background-size: 100% 2px; }
+
+/* Card ou item que sobe levemente no hover. Não combine com data-revelar no mesmo elemento. */
+.elevar { transition: transform var(--duracao, 0.25s) var(--ease, ease), box-shadow var(--duracao, 0.25s) var(--ease, ease); }
+@media (hover: hover) { .elevar:hover { transform: translateY(-4px); box-shadow: var(--sombra, 0 0.5rem 1.5rem rgb(0 0 0 / 0.15)); } }
+.elevar:active { transform: translateY(-1px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .botao[data-efeito="pulsar"] { animation: none; }
+  .botao:hover, .elevar:hover { transform: none; }
+}

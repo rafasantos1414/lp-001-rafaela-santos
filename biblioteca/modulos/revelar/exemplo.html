@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js');</script>
+  <title>Exemplo técnico — revelar</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../esqueleto/style.css">
+  <link rel="stylesheet" href="revelar.css">
+  <style>
+    /* Apenas para a demonstração */
+    .demo { background: var(--cor-superficie); border: 1px solid var(--cor-borda); border-radius: var(--raio); padding: var(--espaco-3); }
+    .espaco { height: 70vh; display: grid; place-items: center; color: var(--cor-texto-suave); }
+  </style>
+</head>
+<body>
+  <main class="container secao pilha">
+    <h1>Revelar ao rolar</h1>
+    <p>Exemplo técnico. Role a página: cada bloco entra de um jeito. Copie só o necessário para a página real.</p>
+
+    <div class="espaco" aria-hidden="true">↓ role</div>
+
+    <div class="grid" data-revelar-grupo style="--min: 12rem">
+      <div class="demo" data-revelar="subir">subir</div>
+      <div class="demo" data-revelar="subir">subir</div>
+      <div class="demo" data-revelar="subir">subir</div>
+      <div class="demo" data-revelar="subir">subir</div>
+    </div>
+
+    <div class="espaco" aria-hidden="true">↓</div>
+
+    <div class="grid" style="--min: 12rem">
+      <div class="demo" data-revelar>fade</div>
+      <div class="demo" data-revelar="descer">descer</div>
+      <div class="demo" data-revelar="esquerda">esquerda</div>
+      <div class="demo" data-revelar="direita" data-atraso="300">direita (atraso 300ms)</div>
+      <div class="demo" data-revelar="zoom">zoom</div>
+    </div>
+    <div class="espaco" aria-hidden="true">fim</div>
+  </main>
+  <script src="revelar.js" defer></script>
+</body>
+</html>

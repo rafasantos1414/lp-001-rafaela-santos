@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exemplo técnico — âncoras</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../esqueleto/style.css">
+  <link rel="stylesheet" href="ancoras.css">
+  <style>
+    :root { --altura-cabecalho: 3.5rem; }
+    .cabecalho-fixo { border-bottom: 1px solid var(--cor-borda); }
+    .cabecalho-fixo .container { height: var(--altura-cabecalho); display: flex; align-items: center; gap: 1.5rem; }
+    .nav-ancoras { display: flex; gap: 1.25rem; }
+    .bloco { min-height: 90vh; padding-top: var(--espaco-4); }
+  </style>
+</head>
+<body>
+  <header class="cabecalho-fixo">
+    <div class="container">
+      <strong>Exemplo</strong>
+      <nav class="nav-ancoras" aria-label="Seções da página">
+        <a href="#um">Um</a><a href="#dois">Dois</a><a href="#tres">Três</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="bloco" id="um"><h1>Navegação por âncoras</h1><p>Exemplo técnico. Clique nos itens do menu.</p></section>
+    <section class="bloco" id="dois"><h2>Seção dois</h2></section>
+    <section class="bloco" id="tres"><h2>Seção três</h2></section>
+  </main>
+  <script src="ancoras.js" defer></script>
+</body>
+</html>

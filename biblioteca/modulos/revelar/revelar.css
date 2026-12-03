@@ -1,0 +1,44 @@
+/* ===== módulo: revelar =====
+   Animação de entrada ao rolar: fade, subir, descer, esquerda, direita, zoom.
+   Uso: <div data-revelar="subir"> ... </div>
+   Escalonado: coloque data-revelar-grupo no elemento pai.
+   Atraso manual: data-atraso="200" (milissegundos).
+   Ajustes: --revelar-dist, --revelar-dur, --revelar-passo.
+   Precisa de: revelar.js. Sem JS (ou se ele falhar) o conteúdo fica visível. */
+
+:root {
+  --revelar-dist: 1.5rem;
+  --revelar-dur: 0.7s;
+  --revelar-passo: 90ms;
+}
+
+/* Elementos que entram pelos lados não podem criar rolagem horizontal.
+   Cortamos no <main> ("clip", diferente de "hidden", não quebra position: sticky
+   nem corta no eixo vertical). Se houver elementos animados fora do <main>
+   (cabeçalho/rodapé), aplique o mesmo overflow-x: clip no contêiner deles.
+   Não aplique em <body>/<html>: o navegador trata como "hidden" no viewport. */
+.js main { overflow-x: clip; }
+
+.js [data-revelar] {
+  opacity: 0;
+  transition:
+    opacity var(--revelar-dur) var(--ease, cubic-bezier(0.22, 1, 0.36, 1)),
+    transform var(--revelar-dur) var(--ease, cubic-bezier(0.22, 1, 0.36, 1));
+  transition-delay: calc(var(--rv-i, 0) * var(--revelar-passo)), calc(var(--rv-i, 0) * var(--revelar-passo));
+}
+.js [data-revelar][data-atraso] { transition-delay: var(--rv-atraso, 0ms), var(--rv-atraso, 0ms); }
+.js [data-revelar="subir"]    { transform: translateY(var(--revelar-dist)); }
+.js [data-revelar="descer"]   { transform: translateY(calc(var(--revelar-dist) * -1)); }
+.js [data-revelar="esquerda"] { transform: translateX(calc(var(--revelar-dist) * -1.5)); }
+.js [data-revelar="direita"]  { transform: translateX(calc(var(--revelar-dist) * 1.5)); }
+.js [data-revelar="zoom"]     { transform: scale(0.94); }
+
+.js [data-revelar].visivel { opacity: 1; transform: none; }
+
+/* Falha segura: se o JavaScript não iniciar em 3s, tudo aparece. */
+.js:not(.js-pronto) [data-revelar] { animation: revelar-falha 0.01s 3s forwards; }
+@keyframes revelar-falha { to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .js [data-revelar] { opacity: 1; transform: none; transition: none; animation: none; }
+}

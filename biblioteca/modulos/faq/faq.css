@@ -1,0 +1,53 @@
+/* ===== módulo: faq =====
+   FAQ expansível com <details>/<summary> nativos: acessível, funciona por
+   teclado e NÃO precisa de JavaScript. Itens com o mesmo name="faq" abrem um
+   de cada vez (navegadores que não suportam apenas deixam abrir vários).
+   Ajustes: --faq-borda  --faq-padding  --faq-icone-cor */
+
+.faq__item { border-bottom: 1px solid var(--faq-borda, var(--cor-borda, #d4d4d8)); }
+.faq__item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 2.75rem;
+  padding: var(--faq-padding, 1.1rem 0);
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+  transition: color var(--duracao, 0.25s) var(--ease, ease);
+}
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary::after {                 /* ícone + que vira − */
+  content: "";
+  flex: none;
+  width: 0.75em; height: 0.75em;
+  color: var(--faq-icone-cor, currentColor);
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 2px 100% no-repeat;
+  transition: transform var(--duracao, 0.25s) var(--ease, ease);
+}
+.faq__item[open] summary::after { transform: rotate(90deg); background-size: 100% 2px, 0 0; }
+.faq__item summary:focus-visible { outline: 3px solid var(--cor-foco, #2563eb); outline-offset: 2px; border-radius: 0.25rem; }
+@media (hover: hover) { .faq__item summary:hover { color: var(--cor-primaria, inherit); } }
+.faq__resposta { padding: 0 0 1.25rem; color: var(--cor-texto-suave, inherit); max-width: 65ch; }
+
+/* Abre e fecha com animação onde o navegador permite; sem isso, abre direto. */
+@supports selector(::details-content) {
+  .faq__item { interpolate-size: allow-keywords; }
+  .faq__item::details-content {
+    block-size: 0;
+    overflow: hidden;
+    transition: block-size var(--duracao, 0.25s) var(--ease, ease), content-visibility var(--duracao, 0.25s) allow-discrete;
+  }
+  .faq__item[open]::details-content { block-size: auto; }
+}
+@supports not selector(::details-content) {
+  .faq__item[open] .faq__resposta { animation: faq-entrar var(--duracao, 0.25s) var(--ease, ease); }
+  @keyframes faq-entrar { from { opacity: 0; transform: translateY(-0.25rem); } }
+}
+@media (prefers-reduced-motion: reduce) {
+  .faq__item::details-content { transition: none; }
+  .faq__item[open] .faq__resposta { animation: none; }
+}

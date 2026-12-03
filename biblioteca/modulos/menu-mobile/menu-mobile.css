@@ -1,0 +1,44 @@
+/* ===== módulo: menu-mobile =====
+   Menu que vira botão "hambúrguer" em telas pequenas (até 47.99em).
+   Sem JS, os links aparecem normalmente (nada fica escondido).
+   Estrutura: veja exemplo.html. Ajustes: --menu-bg  --menu-gap */
+
+.menu__lista { display: flex; flex-wrap: wrap; gap: var(--menu-gap, 1.25rem); margin: 0; padding: 0; list-style: none; }
+.menu__lista a { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; transition: opacity var(--duracao, 0.25s) var(--ease, ease); }
+@media (hover: hover) { .menu__lista a:hover { opacity: 0.7; } }
+
+.menu__botao {
+  display: none; align-items: center; justify-content: center;
+  width: 2.75rem; height: 2.75rem; padding: 0;
+  border: 0; border-radius: var(--raio, 0.5rem); background: transparent; color: inherit;
+}
+.menu__botao:focus-visible { outline: 3px solid var(--cor-foco, #2563eb); outline-offset: 2px; }
+.menu__icone, .menu__icone::before, .menu__icone::after {
+  display: block; width: 1.5rem; height: 2px; background: currentColor; border-radius: 2px;
+  transition: transform var(--duracao, 0.25s) var(--ease, ease), opacity var(--duracao, 0.25s);
+}
+.menu__icone { position: relative; }
+.menu__icone::before, .menu__icone::after { content: ""; position: absolute; left: 0; }
+.menu__icone::before { top: -0.4rem; }
+.menu__icone::after { top: 0.4rem; }
+.menu__botao[aria-expanded="true"] .menu__icone { background: transparent; }
+.menu__botao[aria-expanded="true"] .menu__icone::before { transform: translateY(0.4rem) rotate(45deg); }
+.menu__botao[aria-expanded="true"] .menu__icone::after { transform: translateY(-0.4rem) rotate(-45deg); }
+
+@media (max-width: 47.99em) {
+  .menu[data-pronto] ~ .menu__botao, .menu__botao:not([hidden]) { display: inline-flex; }
+  .menu[data-pronto] {
+    position: absolute; left: 0; right: 0; top: 100%;
+    background: var(--menu-bg, var(--cor-fundo, #fff));
+    box-shadow: var(--sombra, 0 0.5rem 1.5rem rgb(0 0 0 / 0.12));
+    padding: 0.5rem var(--gutter, 1rem) 1rem;
+    visibility: hidden; opacity: 0; transform: translateY(-0.5rem);
+    transition: opacity var(--duracao, 0.25s) var(--ease, ease), transform var(--duracao, 0.25s) var(--ease, ease), visibility 0s linear var(--duracao, 0.25s);
+  }
+  .menu[data-pronto].aberto { visibility: visible; opacity: 1; transform: none; transition-delay: 0s; }
+  .menu[data-pronto] .menu__lista { flex-direction: column; gap: 0; }
+  .menu[data-pronto] .menu__lista a { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .menu[data-pronto] { transition: none; }
+}

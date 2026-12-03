@@ -1,0 +1,58 @@
+/* ===== módulo: carrossel =====
+   Carrossel responsivo baseado em rolagem nativa com "snap".
+   Funciona por toque e por arraste/teclado mesmo sem JavaScript; o JS só
+   acrescenta botões anterior/próximo e pontos.
+   Itens por tela: --por-vista (1 no celular, 2 a partir de 40em, 3 a partir de 64em).
+   Para fixar outro número: style="--por-vista: 1" e use --por-vista-md / --por-vista-lg.
+   Ajustes: --carrossel-gap
+   Com o módulo revelar: aplique data-revelar no carrossel INTEIRO, nunca nos itens
+   (itens fora da tela só seriam revelados quando rolados até a vista). */
+
+.carrossel { position: relative; --carrossel-gap: 1rem; --por-vista: 1; }
+@media (min-width: 40em) { .carrossel { --por-vista: var(--por-vista-md, 2); } }
+@media (min-width: 64em) { .carrossel { --por-vista: var(--por-vista-lg, 3); } }
+
+.carrossel__faixa {
+  display: flex;
+  gap: var(--carrossel-gap);
+  margin: 0;
+  padding: 0.25rem 0 0.75rem;
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+}
+.carrossel__item {
+  flex: 0 0 calc((100% - (var(--por-vista) - 1) * var(--carrossel-gap)) / var(--por-vista));
+  min-width: 0;
+  scroll-snap-align: start;
+}
+.carrossel__faixa:focus-visible { outline: 3px solid var(--cor-foco, #2563eb); outline-offset: 2px; }
+
+/* Controles: só aparecem quando o JS os ativa */
+.carrossel__controles { display: none; align-items: center; justify-content: center; gap: 1rem; margin-top: 0.5rem; }
+.carrossel[data-pronto] .carrossel__controles { display: flex; }
+.carrossel__btn {
+  display: grid; place-items: center;
+  width: 2.75rem; height: 2.75rem;
+  border: 2px solid currentColor; border-radius: 50%;
+  background: transparent; color: inherit; font-size: 1.25rem; line-height: 1;
+  transition: transform var(--duracao, 0.25s) var(--ease, ease), opacity var(--duracao, 0.25s) var(--ease, ease), background-color var(--duracao, 0.25s) var(--ease, ease);
+}
+@media (hover: hover) { .carrossel__btn:hover:not(:disabled) { background: color-mix(in srgb, currentColor 12%, transparent); } }
+.carrossel__btn:active:not(:disabled) { transform: scale(0.92); }
+.carrossel__btn:disabled { opacity: 0.35; cursor: default; }
+.carrossel__btn:focus-visible { outline: 3px solid var(--cor-foco, #2563eb); outline-offset: 3px; }
+.carrossel__pontos { display: flex; gap: 0.25rem; }
+.carrossel__pontos[hidden] { display: none; }
+.carrossel__ponto {
+  position: relative; width: 1.5rem; height: 2rem; padding: 0; border: 0; background: none; cursor: pointer;
+}
+.carrossel__ponto::before {                       /* o ponto visível; a área de toque é maior */
+  content: ""; position: absolute; left: 50%; top: 50%; width: 0.6rem; height: 0.6rem;
+  border-radius: 50%; background: currentColor; opacity: 0.3; transform: translate(-50%, -50%);
+  transition: opacity var(--duracao, 0.25s), transform var(--duracao, 0.25s) var(--ease, ease);
+}
+.carrossel__ponto[aria-current="true"]::before { opacity: 1; transform: translate(-50%, -50%) scale(1.3); }
+.carrossel__ponto:focus-visible { outline: 3px solid var(--cor-foco, #2563eb); outline-offset: 0; border-radius: 0.25rem; }
