@@ -34,7 +34,7 @@
 
 | Pasta em `site/` | Endereço | Objetivo | Criada a partir de | Situação |
 |---|---|---|---|---|
-| `site/` (raiz) | PENDENTE (domínio a definir) | Venda do e-book "Especialista em Seguro de Vida" | `biblioteca/esqueleto` | Rascunho, em aprovação |
+| `site/` (raiz) | PENDENTE (domínio a definir) | Venda do e-book "Especialista em Seguro de Vida" | `biblioteca/esqueleto` | Refeita (2ª versão, a anterior está no histórico do Git); rascunho, em aprovação |
 
 ## 4. Checkout e preços
 
@@ -43,7 +43,7 @@
 
 | Oferta | Preço exibido | Link de compra | Páginas onde aparece |
 |---|---|---|---|
-| E-book "Especialista em Seguro de Vida" | R$ 67,00 | PENDENTE. Na prévia, os 7 botões "Quero me especializar" (atributo `data-evento="checkout"`) levam à seção `#oferta` | `site/` |
+| E-book "Especialista em Seguro de Vida" | R$ 67,00 | PENDENTE. Na prévia, 5 botões "Quero me especializar" (atributo `data-evento="checkout"`) levam à seção `#oferta`; o botão do cartão de oferta é um `<button>` sem link, com aviso de prévia, a trocar por `<a href>` quando o checkout chegar | `site/` |
 
 - **Pendências comerciais:** preço anterior "de R$ 197,00" não exibido até a cliente validar; parcelamento não exibido (não confirmado); order bumps do checkout (Carteira Lucrativa R$ 27, Ficha de Análise das Necessidades R$ 21, Máquina de Aquisição R$ 19) não aparecem na página; nenhum bônus exibido.
 
