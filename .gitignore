@@ -6,3 +6,6 @@ Thumbs.db
 node_modules/
 *.swp
 *~
+
+# PDFs (o e-book completo nunca deve ir para o projeto)
+*.pdf
