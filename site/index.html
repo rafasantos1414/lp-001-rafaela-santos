@@ -35,7 +35,7 @@
 
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 
-  <link rel="preload" href="fonts/newsreader-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/manrope-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="img/capa.webp" imagesrcset="img/capa-420.webp 420w, img/capa.webp 760w" imagesizes="(min-width: 64em) 360px, 62vw" fetchpriority="high">
 
@@ -76,7 +76,7 @@
       </nav>
       <!-- CHECKOUT PENDENTE: botões de compra (data-evento="checkout") apontam para #oferta nesta prévia.
            Quando o link do checkout chegar, troque o href de TODOS eles. -->
-      <a class="botao botao--claro botao--pequeno cabecalho__cta" href="#oferta" data-evento="checkout">Quero me especializar</a>
+      <a class="botao botao--verde botao--pequeno cabecalho__cta" href="#oferta" data-evento="checkout">Quero me especializar</a>
     </div>
   </header>
 
@@ -99,7 +99,7 @@
           <p class="hero__subtitulo">Torne-se especialista em seguro de vida! Domine coberturas, cálculos de capital segurado, diagnóstico de necessidades e técnicas de venda consultiva. Aprenda a apresentar soluções personalizadas, superar objeções e construir uma carteira de clientes sólida e rentável.</p>
 
           <div class="hero__acao">
-            <a class="botao botao--ouro botao--grande" href="#oferta" data-evento="checkout">
+            <a class="botao botao--verde botao--grande" href="#oferta" data-evento="checkout">
               Quero me especializar <svg class="icone botao__seta" aria-hidden="true"><use href="#i-seta"/></svg>
             </a>
             <p class="hero__preco">
@@ -107,23 +107,13 @@
               <span><small>E-book completo</small><strong>R$ 67,00</strong></span>
             </p>
           </div>
-
-          <div class="hero__blocos">
-            <p class="hero__blocos-rotulo"><span aria-hidden="true"></span> Organizado em 4 blocos</p>
-            <ul class="hero__blocos-lista" role="list">
-              <li>Mercado e fundamentos</li>
-              <li>Coberturas</li>
-              <li>Cálculo e abordagem</li>
-              <li>Atuação profissional</li>
-            </ul>
-          </div>
         </div>
 
         <!-- Mockup: livro em perspectiva + páginas reais do e-book -->
         <div class="hero__mockup" data-inclinar>
           <div class="hero__cena">
-            <img class="pagina-solta pagina-solta--a" src="img/sumario-1.webp" width="560" height="793" alt="" decoding="async">
-            <img class="pagina-solta pagina-solta--b" src="img/capitulo-09.webp" width="560" height="793" alt="" decoding="async">
+            <img class="pagina-solta pagina-solta--a" src="img/pag-25.webp" width="680" height="961" alt="" decoding="async">
+            <img class="pagina-solta pagina-solta--b" src="img/pag-46.webp" width="560" height="793" alt="" decoding="async">
             <div class="livro livro--hero">
               <div class="livro__corpo">
                 <img class="livro__capa" src="img/capa.webp" srcset="img/capa-420.webp 420w, img/capa.webp 760w" sizes="(min-width: 64em) 360px, 62vw" width="760" height="1076" fetchpriority="high" alt="Capa do e-book Especialista em Seguro de Vida: o guia definitivo">
@@ -153,17 +143,17 @@
 
         <ol class="perfis" role="list" data-revelar-grupo>
           <li class="perfil perfil--1" data-revelar="subir">
-            <div class="perfil__visual" aria-hidden="true"><img src="img/sumario-1.webp" width="560" height="793" alt="" loading="lazy" decoding="async"></div>
+            <div class="perfil__visual" aria-hidden="true"><img src="img/pag-09.webp" width="680" height="961" alt="" loading="lazy" decoding="async"></div>
             <span class="perfil__num" aria-hidden="true">01</span>
             <p class="perfil__texto">Corretores de seguros habilitados pela SUSEP que querem entrar ou crescer no ramo vida</p>
           </li>
           <li class="perfil perfil--2" data-revelar="subir">
-            <div class="perfil__visual" aria-hidden="true"><img src="img/capitulo-04.webp" width="560" height="793" alt="" loading="lazy" decoding="async"></div>
+            <div class="perfil__visual" aria-hidden="true"><img src="img/pag-47.webp" width="680" height="961" alt="" loading="lazy" decoding="async"></div>
             <span class="perfil__num" aria-hidden="true">02</span>
             <p class="perfil__texto">Corretores de automóvel e outros ramos que querem migrar para seguro de vida e não sabem por onde começar</p>
           </li>
           <li class="perfil perfil--3" data-revelar="subir">
-            <div class="perfil__visual" aria-hidden="true"><img src="img/pagina-calculo.webp" width="560" height="793" alt="" loading="lazy" decoding="async"></div>
+            <div class="perfil__visual" aria-hidden="true"><img src="img/pag-44.webp" width="680" height="961" alt="" loading="lazy" decoding="async"></div>
             <span class="perfil__num" aria-hidden="true">03</span>
             <p class="perfil__texto">Profissionais que já vendem seguro de vida, mas sentem que falta método para calcular o capital certo e conduzir a conversa com o cliente</p>
           </li>
@@ -194,7 +184,7 @@
 
         <div class="resultado" data-revelar="subir">
           <p><strong>Resultado:</strong> vendem por valor ou por hábito, com capital abaixo do que o cliente precisa, e deixam dinheiro na mesa.</p>
-          <a class="botao botao--azul" href="#oferta" data-evento="checkout">Quero me especializar <svg class="icone botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+          <a class="botao botao--verde" href="#oferta" data-evento="checkout">Quero me especializar <svg class="icone botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
         </div>
       </div>
     </section>
@@ -242,10 +232,10 @@
           <div class="vitrine" aria-hidden="true">
             <div class="vitrine__placa"></div>
             <div class="vitrine__moldura">
-              <img class="vitrine__img ativa" data-bloco="1" src="img/capitulo-01.webp" width="560" height="793" alt="" loading="lazy" decoding="async">
-              <img class="vitrine__img" data-bloco="2" src="img/capitulo-04.webp" width="560" height="793" alt="" loading="lazy" decoding="async">
-              <img class="vitrine__img" data-bloco="3" src="img/capitulo-09.webp" width="560" height="793" alt="" loading="lazy" decoding="async">
-              <img class="vitrine__img" data-bloco="4" src="img/capitulo-11.webp" width="560" height="793" alt="" loading="lazy" decoding="async">
+              <img class="vitrine__img ativa" data-bloco="1" src="img/pag-09.webp" width="680" height="961" alt="" loading="lazy" decoding="async">
+              <img class="vitrine__img" data-bloco="2" src="img/pag-32.webp" width="680" height="961" alt="" loading="lazy" decoding="async">
+              <img class="vitrine__img" data-bloco="3" src="img/pag-44.webp" width="680" height="961" alt="" loading="lazy" decoding="async">
+              <img class="vitrine__img" data-bloco="4" src="img/pag-51.webp" width="680" height="961" alt="" loading="lazy" decoding="async">
             </div>
             <p class="vitrine__legenda"><span data-vitrine-num>01</span> / 04</p>
           </div>
@@ -321,13 +311,13 @@
 
         <div class="folheio__area">
           <ul class="folheio__trilho" role="list" tabindex="0" aria-label="Páginas de exemplo do e-book" data-folheio>
-            <li><img src="img/sumario-1.webp" width="560" height="793" alt="Sumário do e-book: introdução e capítulos 1 a 7" loading="lazy" decoding="async"></li>
-            <li><img src="img/sumario-2.webp" width="560" height="793" alt="Sumário do e-book: capítulos 8 a 12 e encerramento" loading="lazy" decoding="async"></li>
-            <li><img src="img/capitulo-01.webp" width="560" height="793" alt="Abertura do capítulo 1: o mercado de seguro de vida no Brasil" loading="lazy" decoding="async"></li>
-            <li><img src="img/capitulo-04.webp" width="560" height="793" alt="Abertura do capítulo 4: cobertura de morte, a base de tudo" loading="lazy" decoding="async"></li>
-            <li><img src="img/capitulo-09.webp" width="560" height="793" alt="Abertura do capítulo 9: como calcular a necessidade de cada benefício" loading="lazy" decoding="async"></li>
-            <li><img src="img/pagina-calculo.webp" width="560" height="793" alt="Página interna com uma tabela de cálculo por cobertura" loading="lazy" decoding="async"></li>
-            <li><img src="img/capitulo-11.webp" width="560" height="793" alt="Abertura do capítulo 11: posicionamento profissional" loading="lazy" decoding="async"></li>
+            <li><img src="img/pag-09.webp" width="680" height="961" alt="Página do e-book com tabela de indicadores do mercado de seguro de vida e a seção “Por que o mercado cresce”" loading="lazy" decoding="async"></li>
+            <li><img src="img/pag-32.webp" width="680" height="961" alt="Página do e-book com exemplo resolvido de diária de afastamento temporário (DIT): R$ 300 por dia" loading="lazy" decoding="async"></li>
+            <li><img src="img/pag-25.webp" width="680" height="961" alt="Página do e-book com o resultado de um cálculo de capital segurado: R$ 2.510.000" loading="lazy" decoding="async"></li>
+            <li><img src="img/pag-44.webp" width="680" height="961" alt="Página do e-book com tabela de fórmula, dados necessários e exemplo de resultado por cobertura" loading="lazy" decoding="async"></li>
+            <li><img src="img/pag-46.webp" width="680" height="961" alt="Página do e-book sobre a estrutura da conversa consultiva e as perguntas de diagnóstico" loading="lazy" decoding="async"></li>
+            <li><img src="img/pag-47.webp" width="680" height="961" alt="Página do e-book sobre como apresentar o número e responder às objeções do cliente" loading="lazy" decoding="async"></li>
+            <li><img src="img/pag-51.webp" width="680" height="961" alt="Página do e-book com tabela de perfis de cliente e argumento central, e o ponto de atenção sobre ética" loading="lazy" decoding="async"></li>
           </ul>
           <div class="folheio__controles" hidden data-folheio-controles>
             <button class="folheio__seta" type="button" data-folheio-ant aria-label="Página anterior"><svg class="icone" aria-hidden="true"><use href="#i-seta-esq"/></svg></button>
@@ -372,7 +362,7 @@
             <p class="preco"><span class="preco__valor">R$ 67,00</span></p>
             <!-- CHECKOUT PENDENTE: este botão ainda não leva a lugar nenhum de propósito.
                  Quando o link chegar, troque <button> por <a href="LINK" data-evento="checkout"> e apague a nota. -->
-            <button class="botao botao--ouro botao--grande botao--largo" type="button" data-evento="checkout" data-checkout-pendente>
+            <button class="botao botao--verde botao--grande botao--largo" type="button" data-evento="checkout" data-checkout-pendente>
               Quero me especializar <svg class="icone botao__seta" aria-hidden="true"><use href="#i-seta"/></svg>
             </button>
             <p class="nota-previa" role="status" data-nota-previa>Prévia: o link de pagamento ainda será integrado a este botão.</p>
@@ -438,7 +428,7 @@
             <svg class="icone" aria-hidden="true"><use href="#i-baixar"/></svg>
             <span><small>E-book completo</small><strong>R$ 67,00</strong></span>
           </p>
-          <a class="botao botao--ouro botao--grande" href="#oferta" data-evento="checkout">Quero me especializar <svg class="icone botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+          <a class="botao botao--verde botao--grande" href="#oferta" data-evento="checkout">Quero me especializar <svg class="icone botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
         </div>
       </div>
     </section>
@@ -463,7 +453,7 @@
     <div class="barra-compra">
       <img class="barra-compra__capa" src="img/capa-420.webp" width="420" height="594" alt="" loading="lazy" decoding="async">
       <p class="barra-compra__preco"><span>E-book</span> R$ 67,00</p>
-      <a class="botao botao--ouro botao--pequeno" href="#oferta" data-evento="checkout">Quero me especializar</a>
+      <a class="botao botao--verde botao--pequeno" href="#oferta" data-evento="checkout">Quero me especializar</a>
     </div>
   </div>
 

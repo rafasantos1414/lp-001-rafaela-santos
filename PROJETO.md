@@ -17,11 +17,11 @@
 
 | Item | Valor |
 |---|---|
-| Cor principal (botões) | Dourado `#c9a227` (`--ouro`), em degradê com `#e4c96f`; texto do botão em `#071a31` |
+| Cor dos botões | Verde `#22c55e`, em degradê de `#4ade80` a `#16a34a`; texto do botão em `#04210f`. Dourado `#c9a227` (`--ouro`) fica como cor de apoio (detalhes, números, selo) |
 | Cor de destaque | Azul-marinho `#0d2746` (`--azul-800`) e `#071a31` (`--azul-900`) |
 | Fundo / superfícies | Off-white `#faf8f4` (`--papel`), areia `#f3eee4` (`--papel-2`), branco nos cartões |
 | Texto | `#16202e` (texto), `#4b5565` (texto suave); sobre azul, `#f4f1ea` e `#b9c4d3`. Dourado para texto sobre fundo claro: `#85660f` (`--ouro-escuro`) |
-| Fonte dos títulos | Newsreader 600 (hospedada em `fonts/`) |
+| Fonte dos títulos | Manrope 800 (hospedada em `fonts/`), sem serifa |
 | Fonte do texto | Manrope 400 e 700 (hospedadas em `fonts/`) |
 | Logo | Não há. Identificação tipográfica com o nome do produto e um losango dourado (CSS) |
 | Estilo de imagens | Somente o próprio e-book: capa original e páginas internas reais em mockups montados em HTML/CSS. Sem foto da especialista, sem banco de imagens |
@@ -74,10 +74,9 @@
 
 | Ativo | Origem / licença | Em nome de quem |
 |---|---|---|
-| Capa e páginas internas do e-book (`site/img/capa*.webp`, `sumario-*.webp`, `capitulo-*.webp`, `pagina-calculo.webp`) | Extraídas do PDF do produto da cliente | Rafaela Santos. PENDENTE: confirmar que a cliente tem licença da imagem usada na capa |
+| Capa e páginas internas do e-book (`site/img/capa*.webp`, `pag-09/25/32/44/46/47/51.webp`; as páginas foram escolhidas por terem conteúdo real, e são só 7 das 56) | Extraídas do PDF do produto da cliente | Rafaela Santos. PENDENTE: confirmar que a cliente tem licença da imagem usada na capa |
 | Imagem de compartilhamento (`site/img/compartilhar.jpg`) | Composição feita para o projeto com a capa original | Rafaela Santos |
-| Newsreader (`site/fonts/newsreader-600.woff2`) | SIL Open Font License 1.1 (`site/fonts/licenca-newsreader-ofl.txt`) | Livre |
-| Manrope (`site/fonts/manrope-*.woff2`) | SIL Open Font License 1.1 (`site/fonts/licenca-manrope-ofl.txt`) | Livre |
+| Manrope (`site/fonts/manrope-400/700/800.woff2`) | SIL Open Font License 1.1 (`site/fonts/licenca-manrope-ofl.txt`) | Livre |
 | Ícones e favicon | Desenhados para este projeto (SVG no próprio código) | Rafaela Santos |
 
 ## 8. Observações e restrições
