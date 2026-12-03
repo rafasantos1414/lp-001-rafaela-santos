@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Marca que o JavaScript está disponível. Sem JS, o conteúdo continua visível. -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <title>Especialista em Seguro de Vida | E-book de Rafaela Santos</title>
+  <meta name="description" content="Torne-se especialista em seguro de vida! Domine coberturas, cálculos de capital segurado, diagnóstico de necessidades e técnicas de venda consultiva.">
+
+  <!-- PREENCHER no go-live (domínio ainda não definido): endereço final desta página, com https:// e barra no fim
+  <link rel="canonical" href="https://PREENCHER.example/">
+  -->
+
+  <!-- ETAPA DE APROVAÇÃO: mantenha. REMOVER esta linha apenas no go-live.
+       Atenção: noindex só orienta os buscadores; NÃO impede o acesso de quem tem o endereço.
+       Para confidencialidade, use a proteção de acesso da hospedagem. -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Compartilhamento (WhatsApp, Facebook, LinkedIn…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Especialista em Seguro de Vida">
+  <meta property="og:description" content="Torne-se especialista em seguro de vida! Domine coberturas, cálculos de capital segurado, diagnóstico de necessidades e técnicas de venda consultiva.">
+  <!-- PREENCHER no go-live: og:url e og:image precisam do endereço completo (https://dominio/...)
+  <meta property="og:url" content="https://PREENCHER.example/">
+  <meta property="og:image" content="https://PREENCHER.example/img/compartilhar.jpg">
+  -->
+  <meta property="og:image" content="img/compartilhar.jpg"><!-- 1200x630 -->
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#071a31">
+
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonte dos títulos e imagem principal carregam primeiro -->
+  <link rel="preload" href="fonts/newsreader-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/manrope-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="img/capa.webp" imagesrcset="img/capa-420.webp 420w, img/capa.webp 760w" imagesizes="(min-width: 64em) 340px, 42vw" fetchpriority="high">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- RASTREAMENTO: nenhum instalado nesta etapa (decisão registrada em PROJETO.md).
+       Antes de instalar, siga guia/04-rastreamento.md (privacidade e consentimento).
+       Nunca use IDs de teste nem IDs de outra conta. -->
+</head>
+<body id="topo">
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Ícones usados na página (desenhados para este projeto) -->
+  <svg class="sr-only" aria-hidden="true" focusable="false">
+    <symbol id="i-seta" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m8.8 12.2 2.2 2.2 4.4-4.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-raio" viewBox="0 0 24 24"><path d="M13 2.5 5 13.5h6l-1 8 8-11h-6l1-8Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arquivo" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 3v5h5M9 13h6M9 17h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-email" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-camadas" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m3 12.5 9 5 9-5M3 16.5l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-lista" viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="17" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 8.5h8M8 12h8M8 15.5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-calculo" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="8" y="5.5" width="8" height="4" rx=".6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 13h.01M12 13h.01M15.5 13h.01M8.5 16.5h.01M12 16.5h.01M15.5 16.5h.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-conversa" viewBox="0 0 24 24"><path d="M20 12a7.5 7.5 0 0 1-11 6.6L4 20l1.4-4.5A7.5 7.5 0 1 1 20 12Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12h.01M12.5 12h.01M16 12h.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-alerta" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.5v5.5M12 16.5h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <!-- SEÇÃO: Cabeçalho -->
+  <header class="cabecalho">
+    <div class="container cabecalho__linha">
+      <p class="marca">
+        <span class="marca__simbolo" aria-hidden="true"></span>
+        <span class="marca__nome">Especialista em Seguro de Vida</span>
+      </p>
+      <!-- CHECKOUT PENDENTE: todos os botões de compra (data-evento="checkout") apontam para #oferta
+           nesta prévia. Quando o link do checkout chegar, troque o href de TODOS eles. -->
+      <a class="botao botao--contorno botao--pequeno cabecalho__cta" href="#oferta" data-evento="checkout">Quero me especializar</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- SEÇÃO: Hero -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="hero__fundo" aria-hidden="true">
+        <span class="hero__grade"></span>
+        <span class="hero__brilho"></span>
+        <svg class="hero__arcos" viewBox="0 0 600 600" fill="none"><circle cx="300" cy="300" r="298" stroke="currentColor"/><circle cx="300" cy="300" r="238" stroke="currentColor"/><circle cx="300" cy="300" r="178" stroke="currentColor" stroke-dasharray="2 6"/></svg>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__texto">
+          <p class="rotulo rotulo--claro"><span>E-book</span> <span class="rotulo__ponto" aria-hidden="true"></span> <span>56 páginas</span></p>
+          <h1 id="hero-titulo" class="hero__titulo">
+            Descubra como vender <span class="destaque-ouro">seguros de vida</span> com <span class="sublinhado">altas comissões<svg class="sublinhado__traco" viewBox="0 0 300 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11C70 4 160 3 297 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" pathLength="1"/></svg></span>, mesmo começando do zero
+          </h1>
+
+          <!-- No celular, o produto e os dados da oferta aparecem antes do subtítulo -->
+          <div class="hero__resumo">
+            <ul class="hero__fatos" role="list">
+              <li><span class="hero__preco">R$ 67,00</span></li>
+              <li><svg class="icone" aria-hidden="true"><use href="#i-raio"/></svg> PDF digital, acesso imediato após a compra</li>
+              <li><svg class="icone" aria-hidden="true"><use href="#i-escudo"/></svg> Garantia incondicional de 7 dias</li>
+            </ul>
+          </div>
+
+          <div class="hero__acao">
+            <a class="botao botao--ouro botao--grande" href="#oferta" data-evento="checkout">
+              Quero me especializar <svg class="icone botao__seta" aria-hidden="true"><use href="#i-seta"/></svg>
+            </a>
+          </div>
+
+          <p class="hero__subtitulo">Torne-se especialista em seguro de vida! Domine coberturas, cálculos de capital segurado, diagnóstico de necessidades e técnicas de venda consultiva. Aprenda a apresentar soluções personalizadas, superar objeções e construir uma carteira de clientes sólida e rentável.</p>
+        </div>
+
+        <!-- Mockup 1: livro em perspectiva + páginas complementares (páginas reais do e-book) -->
+        <div class="hero__mockup" data-inclinar>
+          <div class="hero__cena">
+            <img class="pagina-solta pagina-solta--a" src="img/sumario-1.webp" width="560" height="793" alt="" decoding="async">
+            <img class="pagina-solta pagina-solta--b" src="img/capitulo-09.webp" width="560" height="793" alt="" decoding="async">
+            <div class="livro livro--hero">
+              <div class="livro__corpo">
+                <img class="livro__capa" src="img/capa.webp" srcset="img/capa-420.webp 420w, img/capa.webp 760w" sizes="(min-width: 64em) 340px, 42vw" width="760" height="1076" fetchpriority="high" alt="Capa do e-book Especialista em Seguro de Vida: o guia definitivo">
+                <span class="livro__miolo" aria-hidden="true"></span>
+                <span class="livro__verso" aria-hidden="true"></span>
+              </div>
+              <span class="livro__sombra" aria-hidden="true"></span>
+            </div>
+            <p class="selo-paginas" aria-hidden="true"><strong>56</strong><span>páginas</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO: Para quem é -->
+    <section class="secao para-quem" aria-labelledby="para-quem-titulo">
+      <div class="container para-quem__grid">
+        <div class="para-quem__cabeca">
+          <p class="rotulo" data-revelar="subir"><span class="rotulo__num">01</span> Público</p>
+          <h2 id="para-quem-titulo" class="titulo-secao" data-revelar="subir">Para quem é o e-book</h2>
+        </div>
+
+        <ol class="perfis" role="list" data-revelar-grupo>
+          <li class="perfil" data-revelar="subir">
+            <span class="perfil__num" aria-hidden="true">01</span>
+            <p class="perfil__texto">Corretores de seguros habilitados pela SUSEP que querem entrar ou crescer no ramo vida</p>
+          </li>
+          <li class="perfil" data-revelar="subir">
+            <span class="perfil__num" aria-hidden="true">02</span>
+            <p class="perfil__texto">Corretores de automóvel e outros ramos que querem migrar para seguro de vida e não sabem por onde começar</p>
+          </li>
+          <li class="perfil" data-revelar="subir">
+            <span class="perfil__num" aria-hidden="true">03</span>
+            <p class="perfil__texto">Profissionais que já vendem seguro de vida, mas sentem que falta método para calcular o capital certo e conduzir a conversa com o cliente</p>
+          </li>
+        </ol>
+
+        <aside class="nota" data-revelar="subir" aria-label="Importante">
+          <svg class="icone nota__icone" aria-hidden="true"><use href="#i-escudo"/></svg>
+          <p><strong>Importante:</strong> a habilitação da SUSEP que o corretor já tem cobre o ramo vida. Não é preciso nenhuma habilitação nova.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SEÇÃO: Problema e oportunidade -->
+    <section class="secao problema" aria-labelledby="problema-titulo">
+      <div class="container">
+        <div class="painel">
+          <span class="painel__textura" aria-hidden="true"></span>
+          <p class="rotulo rotulo--claro" data-revelar="subir"><span class="rotulo__num">02</span> O desafio</p>
+          <h2 id="problema-titulo" class="painel__titulo" data-revelar="subir">O ramo vida é um dos segmentos de <span class="destaque-ouro">maior potencial</span> do mercado de seguros brasileiro e, ao mesmo tempo, um dos mais <span class="destaque-tracejado">mal aproveitados</span>.</h2>
+
+          <div class="painel__grid">
+            <div class="painel__tese" data-revelar="subir">
+              <p class="painel__frase">O problema não é legal, é de competência.</p>
+              <p>Muitos corretores nunca receberam uma formação estruturada sobre:</p>
+            </div>
+            <ul class="lacunas" role="list" data-revelar-grupo>
+              <li class="lacuna" data-revelar="subir"><svg class="icone lacuna__icone" aria-hidden="true"><use href="#i-lista"/></svg><span>Quais coberturas existem e como explicar cada uma</span></li>
+              <li class="lacuna" data-revelar="subir"><svg class="icone lacuna__icone" aria-hidden="true"><use href="#i-calculo"/></svg><span>Como calcular a necessidade real de capital segurado do cliente</span></li>
+              <li class="lacuna" data-revelar="subir"><svg class="icone lacuna__icone" aria-hidden="true"><use href="#i-conversa"/></svg><span>Como conduzir uma conversa sobre temas sensíveis como morte, invalidez e doença sem travar</span></li>
+            </ul>
+          </div>
+
+          <div class="resultado" data-revelar="subir">
+            <p><strong class="resultado__rotulo">Resultado:</strong> vendem por valor ou por hábito, com capital abaixo do que o cliente precisa, e deixam dinheiro na mesa.</p>
+            <a class="botao botao--ouro" href="#oferta" data-evento="checkout">Quero me especializar <svg class="icone botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO: O que você recebe -->
+    <section class="secao recebe" aria-labelledby="recebe-titulo">
+      <span class="recebe__numeral" aria-hidden="true">56</span>
+      <div class="container recebe__grid">
+
+        <!-- Mockup 2: o livro e exemplos selecionados de páginas internas -->
+        <div class="mesa" data-revelar="zoom">
+          <div class="mesa__cena">
+            <img class="mesa__pagina mesa__pagina--1" src="img/sumario-2.webp" width="560" height="793" alt="Página de sumário do e-book, com os capítulos 8 a 12 e o encerramento" loading="lazy" decoding="async">
+            <img class="mesa__pagina mesa__pagina--2" src="img/pagina-calculo.webp" width="560" height="793" alt="Página interna do e-book com uma tabela de cálculo por cobertura" loading="lazy" decoding="async">
+            <img class="mesa__pagina mesa__pagina--3" src="img/capitulo-04.webp" width="560" height="793" alt="Abertura do capítulo 4 do e-book: Cobertura de morte, a base de tudo" loading="lazy" decoding="async">
+            <div class="livro livro--mesa">
+              <div class="livro__corpo">
+                <img class="livro__capa" src="img/capa-420.webp" srcset="img/capa-420.webp 420w, img/capa.webp 760w" sizes="(min-width: 64em) 240px, 40vw" width="420" height="594" alt="Capa do e-book Especialista em Seguro de Vida" loading="lazy" decoding="async">
+                <span class="livro__miolo" aria-hidden="true"></span>
+                <span class="livro__verso" aria-hidden="true"></span>
+              </div>
+              <span class="livro__sombra" aria-hidden="true"></span>
+            </div>
+          </div>
+          <ul class="mesa__legendas" role="list" aria-hidden="true">
+            <li class="legenda legenda--1">56 páginas</li>
+            <li class="legenda legenda--2">4 blocos</li>
+            <li class="legenda legenda--3">Exemplos resolvidos passo a passo</li>
+          </ul>
+        </div>
+
+        <div class="recebe__texto">
+          <p class="rotulo" data-revelar="subir"><span class="rotulo__num">03</span> O e-book</p>
+          <h2 id="recebe-titulo" class="titulo-secao" data-revelar="subir">O que você recebe</h2>
+          <p class="recebe__lead" data-revelar="subir">E-book <cite>“Especialista em Seguro de Vida”</cite> (56 páginas), organizado em 4 blocos.</p>
+
+          <ol class="indice" role="list" data-revelar="subir">
+            <li><span>01</span> Mercado e fundamentos</li>
+            <li><span>02</span> Coberturas</li>
+            <li><span>03</span> Cálculo e abordagem</li>
+            <li><span>04</span> Atuação profissional</li>
+          </ol>
+
+          <dl class="ficha" data-revelar="subir">
+            <div class="ficha__linha">
+              <dt><svg class="icone" aria-hidden="true"><use href="#i-arquivo"/></svg> Formato</dt>
+              <dd>PDF digital</dd>
+            </div>
+            <div class="ficha__linha">
+              <dt><svg class="icone" aria-hidden="true"><use href="#i-raio"/></svg> Acesso</dt>
+              <dd>Imediato após a compra</dd>
+            </div>
+            <!-- A CONFIRMAR com a cliente: forma de entrega (texto conforme o FAQ) -->
+            <div class="ficha__linha">
+              <dt><svg class="icone" aria-hidden="true"><use href="#i-email"/></svg> Entrega</dt>
+              <dd>No e-mail cadastrado</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO: O que você aprende -->
+    <section class="secao aprende" id="aprende" aria-labelledby="aprende-titulo">
+      <div class="container">
+        <header class="aprende__cabeca">
+          <p class="rotulo rotulo--claro" data-revelar="subir"><span class="rotulo__num">04</span> Conteúdo</p>
+          <h2 id="aprende-titulo" class="titulo-secao titulo-secao--claro" data-revelar="subir">O que você aprende</h2>
+        </header>
+
+        <div class="aprende__grid">
+          <!-- Página de abertura do capítulo do bloco ativo (troca ao rolar; sem JS, mostra a primeira) -->
+          <div class="vitrine" aria-hidden="true">
+            <div class="vitrine__moldura">
+              <img class="vitrine__img ativa" data-bloco="1" src="img/capitulo-01.webp" width="560" height="793" alt="" loading="lazy" decoding="async">
+              <img class="vitrine__img" data-bloco="2" src="img/capitulo-04.webp" width="560" height="793" alt="" loading="lazy" decoding="async">
+              <img class="vitrine__img" data-bloco="3" src="img/capitulo-09.webp" width="560" height="793" alt="" loading="lazy" decoding="async">
+              <img class="vitrine__img" data-bloco="4" src="img/capitulo-11.webp" width="560" height="793" alt="" loading="lazy" decoding="async">
+            </div>
+            <p class="vitrine__legenda"><span data-vitrine-num>01</span> / 04</p>
+          </div>
+
+          <ol class="blocos" role="list">
+            <li class="bloco" data-bloco="1" data-revelar="subir">
+              <p class="bloco__num" aria-hidden="true">01</p>
+              <h3 class="bloco__titulo"><span class="bloco__rotulo">Bloco 1:</span> Mercado e fundamentos</h3>
+              <ul class="bloco__itens" role="list">
+                <li>O mercado de seguro de vida no Brasil</li>
+                <li>A lógica econômica do ramo vida (a apólice como ativo de carteira)</li>
+                <li>Fundamentos técnicos: capital segurado, prêmio, carência, franquia e regulação</li>
+              </ul>
+            </li>
+            <li class="bloco" data-bloco="2" data-revelar="subir">
+              <p class="bloco__num" aria-hidden="true">02</p>
+              <h3 class="bloco__titulo"><span class="bloco__rotulo">Bloco 2:</span> Coberturas</h3>
+              <ul class="bloco__itens" role="list">
+                <li>Cobertura de morte: a base de tudo</li>
+                <li>Invalidez permanente</li>
+                <li>Afastamento temporário (DIT), a cobertura mais subutilizada do mercado</li>
+                <li>Doenças graves</li>
+                <li>Cirurgias, fraturas e internações</li>
+              </ul>
+            </li>
+            <li class="bloco" data-bloco="3" data-revelar="subir">
+              <p class="bloco__num" aria-hidden="true">03</p>
+              <h3 class="bloco__titulo"><span class="bloco__rotulo">Bloco 3:</span> Cálculo e abordagem</h3>
+              <ul class="bloco__itens" role="list">
+                <li>Como calcular a necessidade de cada benefício, com exemplos resolvidos passo a passo</li>
+                <li>A abordagem consultiva</li>
+              </ul>
+            </li>
+            <li class="bloco" data-bloco="4" data-revelar="subir">
+              <p class="bloco__num" aria-hidden="true">04</p>
+              <h3 class="bloco__titulo"><span class="bloco__rotulo">Bloco 4:</span> Atuação profissional</h3>
+              <ul class="bloco__itens" role="list">
+                <li>Posicionamento profissional</li>
+                <li>Erros que destroem a carreira de um especialista</li>
+                <li>A escada de evolução do especialista</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+
+        <div class="aprende__acao" data-revelar="subir">
+          <p><svg class="icone" aria-hidden="true"><use href="#i-arquivo"/></svg> Formato: PDF digital, acesso imediato após a compra.</p>
+          <a class="botao botao--ouro botao--grande" href="#oferta" data-evento="checkout">Quero me especializar <svg class="icone botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO: Garantia -->
+    <section class="secao garantia" aria-labelledby="garantia-titulo">
+      <div class="container garantia__grid">
+        <div class="selo" data-revelar="zoom" aria-hidden="true">
+          <svg class="selo__anel" viewBox="0 0 200 200">
+            <defs><path id="selo-circulo" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0"/></defs>
+            <text><textPath href="#selo-circulo" textLength="482">GARANTIA INCONDICIONAL · 7 DIAS · GARANTIA INCONDICIONAL · 7 DIAS ·</textPath></text>
+          </svg>
+          <p class="selo__centro"><strong>7</strong><span>dias</span></p>
+        </div>
+        <div class="garantia__texto">
+          <p class="rotulo" data-revelar="subir"><span class="rotulo__num">05</span> Garantia</p>
+          <h2 id="garantia-titulo" class="titulo-secao" data-revelar="subir">Garantia incondicional de 7 dias</h2>
+          <p class="garantia__corpo" data-revelar="subir">Se não gostar do conteúdo, basta pedir o reembolso dentro do prazo e você recebe 100% do valor de volta.</p>
+          <a class="link-seta" href="#oferta" data-evento="checkout" data-revelar="subir">Quero me especializar <svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO: Perguntas frequentes -->
+    <section class="secao faq" aria-labelledby="faq-titulo">
+      <div class="container faq__grid">
+        <div class="faq__cabeca">
+          <p class="rotulo" data-revelar="subir"><span class="rotulo__num">06</span> Dúvidas</p>
+          <h2 id="faq-titulo" class="titulo-secao" data-revelar="subir">Perguntas frequentes</h2>
+        </div>
+        <div class="faq__lista" data-revelar="subir">
+          <details class="faq__item" name="faq" open>
+            <summary>Preciso de uma habilitação nova para vender seguro de vida?</summary>
+            <div class="faq__resposta"><p>Não. A habilitação da SUSEP para intermediação de seguros já cobre o ramo vida.</p></div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>Serve para quem está começando no ramo vida?</summary>
+            <div class="faq__resposta"><p>Sim. O material parte dos fundamentos e vai até cálculo e abordagem consultiva, com exemplos práticos.</p></div>
+          </details>
+          <!-- A CONFIRMAR com a cliente: forma de entrega -->
+          <details class="faq__item" name="faq">
+            <summary>Como recebo o material?</summary>
+            <div class="faq__resposta"><p>Logo após a confirmação do pagamento, você recebe o acesso no e-mail cadastrado.</p></div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>Por quanto tempo tenho acesso?</summary>
+            <div class="faq__resposta"><p>Vitalício.</p></div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>E se eu não gostar?</summary>
+            <div class="faq__resposta"><p>Você tem 7 dias de garantia para pedir o reembolso.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO: Oferta final -->
+    <section class="secao oferta" id="oferta" aria-labelledby="oferta-titulo">
+      <div class="oferta__fundo" aria-hidden="true"></div>
+      <div class="container">
+        <div class="cartao-oferta" data-revelar="subir">
+          <!-- Mockup 3: apresentação objetiva do produto -->
+          <div class="cartao-oferta__produto">
+            <div class="livro livro--oferta">
+              <div class="livro__corpo">
+                <img class="livro__capa" src="img/capa-420.webp" srcset="img/capa-420.webp 420w, img/capa.webp 760w" sizes="(min-width: 64em) 300px, 60vw" width="420" height="594" alt="Capa do e-book Especialista em Seguro de Vida" loading="lazy" decoding="async">
+                <span class="livro__miolo" aria-hidden="true"></span>
+                <span class="livro__verso" aria-hidden="true"></span>
+              </div>
+              <span class="livro__sombra" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <div class="cartao-oferta__info">
+            <p class="rotulo"><span class="rotulo__num">E-book</span> PDF digital</p>
+            <h2 id="oferta-titulo" class="cartao-oferta__titulo">Especialista em Seguro de Vida</h2>
+            <ul class="inclui" role="list">
+              <li><svg class="icone" aria-hidden="true"><use href="#i-arquivo"/></svg> E-book com 56 páginas</li>
+              <li><svg class="icone" aria-hidden="true"><use href="#i-camadas"/></svg> Organizado em 4 blocos</li>
+              <li><svg class="icone" aria-hidden="true"><use href="#i-raio"/></svg> Acesso imediato após a compra</li>
+              <li><svg class="icone" aria-hidden="true"><use href="#i-escudo"/></svg> Garantia incondicional de 7 dias</li>
+            </ul>
+            <!-- PENDENTE (validação da cliente): preço anterior R$ 197,00 não exibido; parcelamento não confirmado -->
+            <p class="preco"><span class="preco__valor">R$ 67,00</span></p>
+            <a class="botao botao--ouro botao--grande botao--largo" href="#oferta" data-evento="checkout" data-efeito="brilho">Quero me especializar <svg class="icone botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SEÇÃO: Rodapé -->
+  <footer class="rodape">
+    <div class="container rodape__linha">
+      <p class="marca marca--rodape">
+        <span class="marca__simbolo" aria-hidden="true"></span>
+        <span class="marca__nome">Especialista em Seguro de Vida</span>
+      </p>
+      <p class="rodape__autoria">Um e-book de Rafaela Santos</p>
+      <!-- PREENCHER antes da publicação definitiva: links para Política de Privacidade e Termos
+           (textos fornecidos pela cliente), razão social e CNPJ. -->
+      <p class="rodape__copy">© 2026 Especialista em Seguro de Vida. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Barra de compra fixa no celular -->
+  <div class="cta-flutuante cta-flutuante--mobile" data-cta-flutuante data-mostrar-apos="#inicio" data-ocultar-em="#oferta">
+    <div class="barra-compra">
+      <img class="barra-compra__capa" src="img/capa-420.webp" width="420" height="594" alt="" loading="lazy" decoding="async">
+      <p class="barra-compra__preco"><span>E-book</span> R$ 67,00</p>
+      <a class="botao botao--ouro botao--pequeno" href="#oferta" data-evento="checkout">Quero me especializar</a>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
