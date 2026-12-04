@@ -34,7 +34,7 @@
 
 | Pasta em `site/` | Endereço | Objetivo | Criada a partir de | Situação |
 |---|---|---|---|---|
-| `site/` (raiz) | PENDENTE (domínio a definir) | Venda do e-book "Especialista em Seguro de Vida" | `biblioteca/esqueleto` | Refeita (2ª versão, a anterior está no histórico do Git); rascunho, em aprovação |
+| `site/` (raiz) | PENDENTE (domínio a definir) | Venda do e-book "Especialista em Seguro de Vida" | `biblioteca/esqueleto` | 3ª versão: segue o template validado da cliente (estrutura, ordem das seções e copy), adaptado ao e-book; as versões anteriores estão no histórico do Git; rascunho, em aprovação |
 
 ## 4. Checkout e preços
 
@@ -43,9 +43,10 @@
 
 | Oferta | Preço exibido | Link de compra | Páginas onde aparece |
 |---|---|---|---|
-| E-book "Especialista em Seguro de Vida" | R$ 67,00 | PENDENTE. Na prévia, 5 botões "Quero me especializar" (atributo `data-evento="checkout"`) levam à seção `#oferta`; o botão do cartão de oferta é um `<button>` sem link, com aviso de prévia, a trocar por `<a href>` quando o checkout chegar | `site/` |
+| E-book "Especialista em Seguro de Vida" | R$ 67,00 | PENDENTE. Na prévia, os botões de navegação levam à seção `#planos`; o botão do cartão do plano ("Quero o e-book") é um `<button data-checkout-pendente>` sem link, com aviso de prévia, a trocar por `<a href>` quando o checkout chegar | `site/` |
 
-- **Pendências comerciais:** preço anterior "de R$ 197,00" não exibido até a cliente validar; parcelamento não exibido (não confirmado); order bumps do checkout (Carteira Lucrativa R$ 27, Ficha de Análise das Necessidades R$ 21, Máquina de Aquisição R$ 19) não aparecem na página; nenhum bônus exibido.
+- **Pendências comerciais:** "De R$197 por R$67" exibido conforme o formulário da cliente (confirmar que R$197 é um preço praticado de verdade); plano único (o template tem 2 planos e pop-up de downsell, não usados por falta de oferta real); parcelamento não exibido (não confirmado); order bumps do checkout (Carteira Lucrativa R$ 27, Ficha de Análise das Necessidades R$ 21, Máquina de Aquisição R$ 19) não aparecem na página; seção de bônus com espaço reservado.
+- **Faixa de topo:** sem data automática (a do template renovava a data todo dia, o que é prazo falso; risco de propaganda enganosa e de reprovação em anúncios). Selo "Valor promocional" no lugar de "Oferta por tempo limitado" pelo mesmo motivo.
 
 ## 5. Rastreamento
 
@@ -82,6 +83,8 @@
 ## 8. Observações e restrições
 
 - **Promessa principal (validar com a cliente):** o título "altas comissões, mesmo começando do zero" é promessa de ganho e pode ser barrado ou restringido em plataformas de anúncio; o público declarado são corretores já habilitados. Mantido conforme a copy até a cliente decidir.
+- **Espaços reservados (só na prévia; preencher ou remover antes do go-live):** comparação de preço (aguardando valores reais), depoimentos (aguardando prints reais) e bônus (a confirmar). Marcados na página com a etiqueta "Prévia · espaço reservado".
+- **Seção "O problema" da copy:** não entrou, porque o template não tem essa seção.
 - **Seção sobre a especialista:** omitida até haver biografia e foto reais confirmadas. Não citar a MAG Seguros sem autorização.
 - **Entrega do material:** a página diz "no e-mail cadastrado", conforme o FAQ da copy. PENDENTE confirmar com a cliente.
 - **Correções de copy aplicadas (autorizadas):** FAQ "vitalício" virou "Vitalício." e foram removidos caracteres invisíveis; os dois pontos depois de "organizado em 4 blocos" viraram ponto, porque os blocos aparecem na seção seguinte.
