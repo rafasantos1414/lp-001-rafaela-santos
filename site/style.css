@@ -114,14 +114,6 @@ p { text-wrap: pretty; }
 .chips li { padding: 0.5rem 0.9rem; border-radius: 999px; background: var(--branco); box-shadow: 0 1px 3px rgb(0 0 0 / 0.1); font-size: 0.875rem; font-weight: 700; color: var(--azul-800); }
 .chips--ouro li { background: var(--ouro); color: var(--azul-900); box-shadow: none; }
 
-/* Espaço reservado (só para a prévia: remover ou preencher antes do go-live) */
-.reservado { position: relative; max-width: 52rem; margin-inline: auto; padding: 2.5rem 1.5rem 2rem; border: 2px dashed #b9a56a; border-radius: var(--raio-grande); background: #fffdf6; text-align: center; color: var(--texto-suave); }
-.reservado .titulo { margin-bottom: 0.75rem; }
-.reservado__tag { position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); white-space: nowrap; padding: 0.35rem 0.9rem; border-radius: 999px; background: var(--ouro); color: var(--azul-900); font-size: 0.75rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
-.reservado__colunas { display: grid; gap: 1rem; margin-top: 1.5rem; }
-.reservado__colunas { grid-template-columns: 1fr 1fr; }
-.reservado__colunas span { padding: 1.25rem 0.5rem; border-radius: var(--raio); background: var(--cinza-fundo); font-weight: 800; color: #8a8f98; }
-
 /* 3. FAIXA DE TOPO --------------------------------------------------------- */
 .faixa { padding: 0.55rem 0.75rem; background: var(--ouro); color: var(--azul-900); text-align: center; font-weight: 800; font-size: clamp(0.75rem, 0.65rem + 0.5vw, 1rem); line-height: 1.3; letter-spacing: 0.02em; }
 
@@ -183,9 +175,6 @@ p { text-wrap: pretty; }
 .cartao h3 { font-size: 1.25rem; color: var(--azul-800); margin-bottom: 0.5rem; }
 .cartao p { color: var(--texto-suave); font-size: 0.9375rem; }
 .nota-importante { max-width: 44rem; margin: 2rem auto 0; padding: 1rem 1.25rem; border-left: 4px solid var(--ouro); border-radius: 0.5rem; background: var(--cinza-fundo); font-size: 0.9375rem; }
-
-/* 8. COMPARAÇÃO (reservado) ----------------------------------------------- */
-.comparacao { padding-block: var(--espaco-secao); background: #fafafa; }
 
 /* 10. TUDO O QUE ESTÁ INCLUÍDO -------------------------------------------- */
 .incluido { padding-block: var(--espaco-secao); }

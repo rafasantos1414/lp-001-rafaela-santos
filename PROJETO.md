@@ -84,7 +84,7 @@
 ## 8. Observações e restrições
 
 - **Promessa principal (validar com a cliente):** o título "altas comissões, mesmo começando do zero" é promessa de ganho e pode ser barrado ou restringido em plataformas de anúncio; o público declarado são corretores já habilitados. Mantido conforme a copy até a cliente decidir.
-- **Espaços reservados (só na prévia; preencher ou remover antes do go-live):** comparação de preço (aguardando valores reais). A seção de depoimentos foi removida a pedido da cliente. Marcados na página com a etiqueta "Prévia · espaço reservado".
+- **Seções do template não usadas (a pedido da cliente):** comparação de preço e depoimentos foram removidas. Marcados na página com a etiqueta "Prévia · espaço reservado".
 - **Seção "O problema" da copy:** não entrou, porque o template não tem essa seção.
 - **Seção sobre a especialista:** omitida até haver biografia e foto reais confirmadas. Não citar a MAG Seguros sem autorização.
 - **Entrega do material:** a página diz "no e-mail cadastrado", conforme o FAQ da copy. PENDENTE confirmar com a cliente.
