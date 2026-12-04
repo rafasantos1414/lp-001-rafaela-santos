@@ -145,18 +145,6 @@
       </div>
     </section>
 
-    <!-- SEÇÃO: Depoimentos — ESPAÇO RESERVADO (aguardando prints reais) -->
-    <section class="depoimentos escuro">
-      <div class="container">
-        <h2 class="titulo">Depoimentos de quem estudou com o <span class="ouro">e-book</span></h2>
-        <div class="reservado reservado--escuro">
-          <span class="reservado__tag">Prévia · espaço reservado</span>
-          <p>Aguardando os prints de depoimentos reais. Eles entram aqui em carrossel, como no modelo.</p>
-          <div class="reservado__prints" aria-hidden="true"><span></span><span></span><span></span></div>
-        </div>
-      </div>
-    </section>
-
     <!-- SEÇÃO: Tudo o que está incluído -->
     <section class="incluido">
       <div class="container">
@@ -198,16 +186,41 @@
       </div>
     </section>
 
-    <!-- SEÇÃO: Bônus — ESPAÇO RESERVADO (bônus a confirmar com a cliente) -->
+    <!-- SEÇÃO: Bônus (materiais da pasta BÔNUS do Drive da cliente) -->
     <section class="bonus">
       <div class="container">
         <p class="sobretitulo">E TEM MAIS...</p>
         <h2 class="titulo titulo--escuro">VOCÊ TAMBÉM VAI RECEBER</h2>
-        <div class="reservado">
-          <span class="reservado__tag">Prévia · espaço reservado</span>
-          <p>Bônus a confirmar com a Rafaela. Hoje os materiais extras são vendidos à parte no checkout, por isso não aparecem como bônus.</p>
-          <div class="reservado__bonus" aria-hidden="true"><span>🎁 Bônus 1</span><span>🎁 Bônus 2</span><span>🎁 Bônus 3</span></div>
-        </div>
+        <div class="centro centro--topo"><span class="etiqueta-ouro">🎁 3 BÔNUS EXCLUSIVOS</span></div>
+        <ul class="grade-bonus" role="list">
+          <li class="bonus-card">
+            <p class="bonus-card__num">🎁 BÔNUS 1</p>
+            <div class="bonus-capa bonus-capa--guia" aria-hidden="true"><span class="bonus-capa__tipo">Guia</span><span class="bonus-capa__titulo">A Ficha de Análise de Necessidades</span><span class="bonus-capa__marca">Especialista em Seguro de Vida</span></div>
+            <p class="bonus-card__funcao">Pra fazer o diagnóstico completo</p>
+            <h3>A Ficha de Análise de Necessidades</h3>
+            <p class="bonus-card__desc">Como coletar, interpretar e transformar informações em um planejamento de proteção personalizado para o cliente e sua família.</p>
+            <p class="bonus-card__beneficio">Você dimensiona os capitais ideais e apresenta um planejamento personalizado ao cliente.</p>
+            <p class="bonus-card__preco">GRÁTIS</p>
+          </li>
+          <li class="bonus-card">
+            <p class="bonus-card__num">🎁 BÔNUS 2</p>
+            <div class="bonus-capa bonus-capa--planilha" aria-hidden="true"><span class="bonus-capa__tipo">Planilha</span><span class="bonus-capa__titulo">Ficha de Análise de Necessidades Editável</span><span class="bonus-capa__marca">Especialista em Seguro de Vida</span></div>
+            <p class="bonus-card__funcao">Pra usar no atendimento</p>
+            <h3>Ficha de Análise de Necessidades Editável</h3>
+            <p class="bonus-card__desc">Planilha com quatro abas: Ficha, Exemplo Preenchido, Roteiro de Perguntas e Checklist de Qualidade.</p>
+            <p class="bonus-card__beneficio">Você preenche os dados do cliente e a planilha calcula o capital por morte, invalidez e doenças graves e a diária por incapacidade temporária.</p>
+            <p class="bonus-card__preco">GRÁTIS</p>
+          </li>
+          <li class="bonus-card">
+            <p class="bonus-card__num">🎁 BÔNUS 3</p>
+            <div class="bonus-capa bonus-capa--ebook" aria-hidden="true"><span class="bonus-capa__tipo">E-book</span><span class="bonus-capa__titulo">Agenda Cheia: o Método de Prospecção</span><span class="bonus-capa__marca">Especialista em Seguro de Vida</span></div>
+            <p class="bonus-card__funcao">Pra encher a sua agenda</p>
+            <h3>Agenda Cheia: o Método de Prospecção</h3>
+            <p class="bonus-card__desc">12 canais de prospecção, scripts e um plano de 30 dias para o corretor de seguro de vida.</p>
+            <p class="bonus-card__beneficio">Você cria uma rotina de geração de oportunidades e conquista as primeiras reuniões.</p>
+            <p class="bonus-card__preco">GRÁTIS</p>
+          </li>
+        </ul>
       </div>
     </section>
 
@@ -233,6 +246,9 @@
             <li>Bloco 2: Coberturas</li>
             <li>Bloco 3: Cálculo e abordagem</li>
             <li>Bloco 4: Atuação profissional</li>
+            <li class="bonus-item"><strong>Bônus 1:</strong> A Ficha de Análise de Necessidades (guia)</li>
+            <li class="bonus-item"><strong>Bônus 2:</strong> Ficha de Análise de Necessidades Editável (planilha)</li>
+            <li class="bonus-item"><strong>Bônus 3:</strong> Agenda Cheia: o Método de Prospecção</li>
             <li>Acesso vitalício</li>
             <li>Garantia incondicional de 7 dias</li>
           </ul>
@@ -241,9 +257,7 @@
             <p class="plano__valor">R$67</p>
             <span class="plano__economia">Você economiza R$130</span>
           </div>
-          <!-- PREENCHER: quando houver o link de checkout, trocar este <button> por <a class="botao botao--largo" href="LINK">…</a> -->
-          <button class="botao botao--largo" type="button" data-checkout-pendente aria-describedby="aviso-checkout">QUERO O E-BOOK <span aria-hidden="true">→</span></button>
-          <p class="aviso-checkout" id="aviso-checkout" role="status">Prévia: o link de pagamento ainda será integrado.</p>
+          <a class="botao botao--largo" href="https://pay.hub.la/ia0Bxcjhum05fozqPjJJ" data-evento="checkout">QUERO O E-BOOK <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -274,7 +288,7 @@
         <ol class="grade-acesso" role="list">
           <li><span class="acesso__n">1</span><h3>Conclua sua compra</h3><p>Logo após a confirmação do pagamento, seu acesso é liberado.</p></li>
           <li><span class="acesso__n">2</span><h3>Receba o e&#8209;mail de acesso</h3><p>Você recebe o acesso no e-mail cadastrado.</p></li>
-          <li><span class="acesso__n">3</span><h3>Baixe o material</h3><ul class="lista-check lista-check--pequena" role="list"><li>E-book completo de 56 páginas</li><li>Os 4 blocos, do mercado à atuação profissional</li></ul></li>
+          <li><span class="acesso__n">3</span><h3>Baixe o material</h3><ul class="lista-check lista-check--pequena" role="list"><li>E-book completo de 56 páginas</li><li>Os 4 blocos, do mercado à atuação profissional</li><li>Os 3 bônus exclusivos</li></ul></li>
           <li><span class="acesso__n">4</span><h3>Comece a se especializar</h3><p>Siga o passo a passo, dos fundamentos ao cálculo e à abordagem consultiva.</p></li>
         </ol>
       </div>

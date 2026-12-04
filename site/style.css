@@ -118,13 +118,9 @@ p { text-wrap: pretty; }
 .reservado { position: relative; max-width: 52rem; margin-inline: auto; padding: 2.5rem 1.5rem 2rem; border: 2px dashed #b9a56a; border-radius: var(--raio-grande); background: #fffdf6; text-align: center; color: var(--texto-suave); }
 .reservado .titulo { margin-bottom: 0.75rem; }
 .reservado__tag { position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); white-space: nowrap; padding: 0.35rem 0.9rem; border-radius: 999px; background: var(--ouro); color: var(--azul-900); font-size: 0.75rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
-.reservado__colunas, .reservado__bonus, .reservado__prints { display: grid; gap: 1rem; margin-top: 1.5rem; }
+.reservado__colunas { display: grid; gap: 1rem; margin-top: 1.5rem; }
 .reservado__colunas { grid-template-columns: 1fr 1fr; }
-.reservado__colunas span, .reservado__bonus span { padding: 1.25rem 0.5rem; border-radius: var(--raio); background: var(--cinza-fundo); font-weight: 800; color: #8a8f98; }
-@media (min-width: 40em) { .reservado__bonus { grid-template-columns: repeat(3, 1fr); } }
-.reservado--escuro { background: rgb(255 255 255 / 0.04); border-color: rgb(201 162 39 / 0.6); color: var(--texto-claro-suave); }
-.reservado__prints { grid-template-columns: repeat(3, 1fr); max-width: 30rem; margin-inline: auto; }
-.reservado__prints span { aspect-ratio: 7 / 11; border-radius: var(--raio); background: rgb(255 255 255 / 0.07); border: 1px solid rgb(255 255 255 / 0.12); }
+.reservado__colunas span { padding: 1.25rem 0.5rem; border-radius: var(--raio); background: var(--cinza-fundo); font-weight: 800; color: #8a8f98; }
 
 /* 3. FAIXA DE TOPO --------------------------------------------------------- */
 .faixa { padding: 0.55rem 0.75rem; background: var(--ouro); color: var(--azul-900); text-align: center; font-weight: 800; font-size: clamp(0.75rem, 0.65rem + 0.5vw, 1rem); line-height: 1.3; letter-spacing: 0.02em; }
@@ -191,9 +187,6 @@ p { text-wrap: pretty; }
 /* 8. COMPARAÇÃO (reservado) ----------------------------------------------- */
 .comparacao { padding-block: var(--espaco-secao); background: #fafafa; }
 
-/* 9. DEPOIMENTOS (reservado) ---------------------------------------------- */
-.depoimentos { padding-block: var(--espaco-secao); }
-
 /* 10. TUDO O QUE ESTÁ INCLUÍDO -------------------------------------------- */
 .incluido { padding-block: var(--espaco-secao); }
 .grade-incluido { display: grid; gap: 1.25rem; }
@@ -209,9 +202,38 @@ p { text-wrap: pretty; }
 .item-incluido p { color: var(--texto-suave); }
 .incluido .chips { max-width: 52rem; margin: 2.5rem auto 0; padding: 0.75rem; border-radius: var(--raio-grande); background: #fafafa; }
 
-/* 11. BÔNUS (reservado) --------------------------------------------------- */
+/* 11. BÔNUS --------------------------------------------------------------- */
 .bonus { padding-block: 0 var(--espaco-secao); }
+.bonus .titulo { margin-bottom: 1.25rem; }
 .sobretitulo { text-align: center; margin-bottom: 0.75rem; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.24em; color: var(--ouro-escuro); }
+.centro--topo { margin: 0 0 2.5rem; }
+.etiqueta-ouro { padding: 0.6rem 1.25rem; border-radius: 999px; background: var(--ouro); color: var(--azul-900); font-size: clamp(0.875rem, 0.8rem + 0.3vw, 1rem); font-weight: 800; }
+.grade-bonus { display: grid; gap: 1.5rem; }
+@media (min-width: 56em) { .grade-bonus { grid-template-columns: repeat(3, 1fr); gap: 1.75rem; } }
+.bonus-card { display: flex; flex-direction: column; align-items: center; padding: 1.25rem 1.5rem 1.75rem; border: 2px dashed var(--ouro); border-radius: var(--raio-grande); background: #fafafa; text-align: center; box-shadow: 0 0.5rem 1.25rem -0.75rem rgb(0 0 0 / 0.2); transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease); }
+@media (hover: hover) { .bonus-card:hover { transform: translateY(-4px); box-shadow: 0 1.25rem 2rem -1rem rgb(13 39 70 / 0.35); } }
+.bonus-card__num { padding: 0.45rem 1.1rem; border-radius: 999px; background: var(--ouro); color: var(--azul-900); font-size: 0.9375rem; font-weight: 800; letter-spacing: 0.04em; }
+.bonus-card__funcao { margin-top: 1.5rem; font-size: 0.875rem; font-weight: 700; color: #6b7280; }
+.bonus-card h3 { margin-top: 0.4rem; font-size: 1.25rem; color: var(--azul-800); }
+.bonus-card__desc { margin-top: 0.75rem; font-size: 0.9375rem; color: var(--texto-suave); }
+.bonus-card__beneficio { position: relative; margin-top: 1rem; padding-left: 1.75rem; text-align: left; font-size: 0.9375rem; font-weight: 700; color: var(--azul-800); }
+.bonus-card__beneficio::before { content: ""; position: absolute; left: 0; top: 0.15em; width: 1.2rem; height: 1.2rem; border-radius: 50%; background: #16a34a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center / 72% no-repeat; }
+.bonus-card__preco { margin-top: auto; padding-top: 1.25rem; font-size: 1.25rem; font-weight: 800; color: #15803d; }
+
+/* Capas dos bônus montadas em CSS (identidade da coleção: azul e dourado) */
+.bonus-capa { position: relative; display: flex; flex-direction: column; justify-content: center; gap: 0.6rem; width: 9.5rem; aspect-ratio: 3 / 4.2; margin-top: 1.25rem; padding: 1rem 0.9rem; border-radius: 3px 6px 6px 3px; background: linear-gradient(160deg, var(--azul-700), var(--azul-900)); color: #fff; text-align: left; box-shadow: inset 6px 0 0 rgb(0 0 0 / 0.22), 0 1.25rem 1.75rem -0.75rem rgb(7 26 49 / 0.6); transform: rotate(-3deg); }
+.bonus-capa::before { content: ""; position: absolute; inset: 0.55rem 0.55rem auto auto; width: 2.25rem; height: 2px; background: var(--ouro); }
+.bonus-capa__tipo { font-size: 0.625rem; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ouro-claro); }
+.bonus-capa__titulo { font-size: 0.95rem; font-weight: 800; line-height: 1.2; }
+.bonus-capa__marca { position: absolute; left: 0.9rem; right: 0.9rem; bottom: 0.7rem; padding-top: 0.4rem; border-top: 1px solid rgb(201 162 39 / 0.5); font-size: 0.5rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--texto-claro-suave); }
+.bonus-capa--planilha { background: #fff; color: var(--azul-800); transform: rotate(2deg); box-shadow: inset 0 0 0 1px #d8dde4, 0 1.25rem 1.75rem -0.75rem rgb(7 26 49 / 0.45); background-image: linear-gradient(var(--azul-800), var(--azul-800)), repeating-linear-gradient(0deg, transparent 0 0.9rem, #e3e7ec 0.9rem calc(0.9rem + 1px)), repeating-linear-gradient(90deg, transparent 0 2.1rem, #e3e7ec 2.1rem calc(2.1rem + 1px)); background-size: 100% 1.9rem, 100% 100%, 100% 100%; background-repeat: no-repeat, repeat, repeat; padding-top: 2.6rem; justify-content: flex-start; }
+.bonus-capa--planilha::before { inset: 0.8rem auto auto 0.9rem; }
+.bonus-capa--planilha .bonus-capa__tipo { color: var(--ouro-escuro); }
+.bonus-capa--planilha .bonus-capa__marca { color: var(--texto-suave); background: #fff; }
+.bonus-capa--ebook { background: linear-gradient(160deg, #1d4675, var(--azul-950)); }
+
+/* Itens de bônus na lista do plano: presente no lugar do check */
+.lista-check .bonus-item::before { content: "🎁"; background: none; width: auto; height: auto; top: 0; font-size: 1.05rem; }
 
 /* 12. PLANO ---------------------------------------------------------------- */
 .planos { padding-block: var(--espaco-secao); background: var(--branco); }
@@ -227,8 +249,6 @@ p { text-wrap: pretty; }
 .plano__preco s { color: var(--vermelho); }
 .plano__valor { font-size: clamp(3.25rem, 2.5rem + 3vw, 4.25rem); font-weight: 800; line-height: 1.1; color: #15803d; letter-spacing: -0.03em; }
 .plano__economia { display: inline-block; margin-top: 0.75rem; padding: 0.45rem 1rem; border-radius: 999px; background: #dcf3e2; color: #166534; font-size: 0.875rem; font-weight: 700; }
-.aviso-checkout { margin-top: 0.9rem; text-align: center; font-size: 0.8125rem; color: var(--texto-suave); }
-.aviso-checkout.ativo { color: var(--ouro-escuro); font-weight: 700; }
 
 /* Celular com o e-book dentro */
 .celular { width: min(62%, 13rem); aspect-ratio: 9 / 18.5; margin: 1.5rem auto; padding: 0.5rem; border-radius: 2.2rem; background: linear-gradient(145deg, #2a3a50, #0a1422); box-shadow: 0 0 0 2px #46566c, 0 1.5rem 2.5rem -1rem rgb(0 0 0 / 0.6); }

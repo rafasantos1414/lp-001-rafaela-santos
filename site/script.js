@@ -37,14 +37,4 @@
     });
   }
 
-  /* 3. Botão de compra sem checkout (prévia): destaca o aviso em vez de simular compra. */
-  document.querySelectorAll('[data-checkout-pendente]').forEach(function (botao) {
-    botao.addEventListener('click', function () {
-      var aviso = document.getElementById(botao.getAttribute('aria-describedby'));
-      if (!aviso) return;
-      aviso.classList.remove('ativo');
-      void aviso.offsetWidth;
-      aviso.classList.add('ativo');
-    });
-  });
 })();
