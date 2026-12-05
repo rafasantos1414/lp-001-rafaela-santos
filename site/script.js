@@ -37,4 +37,11 @@
     });
   }
 
+  /* 3. Meta Pixel: registra o início de checkout ao clicar no botão de compra (só se o pixel carregou). */
+  document.querySelectorAll('[data-evento="checkout"]').forEach(function (botao) {
+    botao.addEventListener('click', function () {
+      if (typeof window.fbq === 'function') window.fbq('track', 'InitiateCheckout');
+    });
+  });
+
 })();

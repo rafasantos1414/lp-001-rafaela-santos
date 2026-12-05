@@ -1,0 +1,21 @@
+/* Página legal — estilo próprio (cada página é autônoma). Cores da marca no :root. */
+:root { --azul-800: #0d2746; --azul-900: #071a31; --ouro: #c9a227; --ouro-escuro: #85660f; --texto: #16202e; --texto-suave: #4b5565; --linha: #e4e1d8; --fonte: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+body { background: #faf8f4; color: var(--texto); font-family: var(--fonte); font-size: 1rem; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+a { color: var(--azul-800); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--ouro); outline-offset: 3px; }
+.topo { background: var(--azul-800); color: #fff; padding: 1rem clamp(1rem, 4vw, 2rem); }
+.topo a { color: #fff; font-weight: 700; text-decoration: none; }
+.topo a:hover { text-decoration: underline; }
+main { width: min(100% - 2rem, 46rem); margin: 0 auto; padding: clamp(2rem, 5vw, 3.5rem) 0 4rem; }
+h1 { font-size: clamp(1.75rem, 1.3rem + 2vw, 2.5rem); line-height: 1.15; color: var(--azul-800); letter-spacing: -0.02em; }
+.atualizacao { margin-top: 0.5rem; color: var(--texto-suave); font-size: 0.9375rem; }
+h2 { margin-top: 2.25rem; padding-top: 1.25rem; border-top: 1px solid var(--linha); font-size: 1.2rem; color: var(--azul-800); }
+p, ul { margin-top: 0.85rem; }
+ul { padding-left: 1.25rem; }
+li + li { margin-top: 0.35rem; }
+.identificacao { margin-top: 1.5rem; padding: 1rem 1.25rem; border-left: 4px solid var(--ouro); border-radius: 0.5rem; background: #fff; }
+.identificacao p { margin-top: 0.25rem; }
+.rodape { padding: 1.5rem 1rem; background: #0a0a0a; color: rgb(255 255 255 / 0.7); text-align: center; font-size: 0.875rem; }
+.rodape a { color: rgb(255 255 255 / 0.85); }

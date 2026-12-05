@@ -34,6 +34,7 @@
 
 | Pasta em `site/` | Endereço | Objetivo | Criada a partir de | Situação |
 |---|---|---|---|---|
+| `site/politica-de-privacidade/` e `site/termos-de-uso/` | PENDENTE (domínio a definir) + `/politica-de-privacidade/` e `/termos-de-uso/` | Documentos legais (páginas simples, estilo próprio) | criadas do zero | Rascunho, em aprovação |
 | `site/` (raiz) | PENDENTE (domínio a definir) | Venda do e-book "Especialista em Seguro de Vida" | `biblioteca/esqueleto` | 3ª versão: segue o template validado da cliente (estrutura, ordem das seções e copy), adaptado ao e-book; as versões anteriores estão no histórico do Git; rascunho, em aprovação |
 
 ## 4. Checkout e preços
@@ -55,13 +56,13 @@
 
 | Ferramenta | ID | Observações |
 |---|---|---|
-| Meta Pixel | não usa (por enquanto) | Cliente ainda não tem pixel |
+| Meta Pixel | 3643293399162894 | Só na página principal (`site/index.html`): PageView ao abrir e InitiateCheckout ao clicar no botão de compra (`data-evento="checkout"`, em `script.js`). Código oficial enviado pela cliente |
 | Google Analytics 4 | não usa | |
 | Google Ads | não usa | |
 | TikTok Pixel | não usa | |
 | Outros | não usa | |
 
-**Privacidade e consentimento:** sem rastreadores não essenciais nesta etapa, portanto sem aviso de cookies (decisão da desenvolvedora nesta fase). Antes de instalar qualquer ferramenta, reavaliar conforme `guia/04-rastreamento.md` e registrar a decisão da cliente aqui.
+**Privacidade e consentimento:** a cliente decidiu instalar o Meta Pixel **sem aviso de cookies** (carrega para todo visitante assim que a página abre), mesmo após ser informada de que o caminho mais seguro pela LGPD e pelo guia da ANPD seria carregar só após o consentimento (5/12/2026). A Política de Privacidade (`site/politica-de-privacidade/`) descreve o pixel, cita legítimo interesse como base e explica como bloquear cookies. Os textos da Política e dos Termos (`site/termos-de-uso/`) são um modelo redigido no projeto: recomenda-se revisão por advogado.
 
 ## 6. Hospedagem e domínio
 
@@ -90,5 +91,5 @@
 - **Entrega do material:** a página diz "no e-mail cadastrado", conforme o FAQ da copy. PENDENTE confirmar com a cliente.
 - **Correções de copy aplicadas (autorizadas):** FAQ "vitalício" virou "Vitalício." e foram removidos caracteres invisíveis; os dois pontos depois de "organizado em 4 blocos" viraram ponto, porque os blocos aparecem na seção seguinte.
 - **Títulos de seção adaptados (autorizado):** "Para quem é o e-book", "O que você recebe", "O que você aprende", "Perguntas frequentes".
-- **Rodapé:** Política de Privacidade, Termos, razão social e CNPJ PENDENTES antes da publicação definitiva.
+- **Rodapé:** links para Política de Privacidade e Termos de Uso; identificação da responsável (Aline Rafaela de Oliveira Santos, CPF, e-mail alinerafaela2318@gmail.com), exigida no comércio eletrônico (Decreto 7.962/2013). PENDENTE: endereço físico para contato, se a cliente quiser informar.
 - **Indexação:** a página está com `noindex, nofollow` (etapa de aprovação). `canonical`, `og:url` e `og:image` com endereço completo serão preenchidos quando houver domínio.

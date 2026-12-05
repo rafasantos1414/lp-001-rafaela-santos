@@ -281,6 +281,9 @@ p { text-wrap: pretty; }
 
 /* 16. RODAPÉ --------------------------------------------------------------- */
 .rodape { padding: 1.75rem 1rem; background: #0a0a0a; color: #fff; text-align: center; font-size: 0.9375rem; }
+.rodape__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.5rem; margin-top: 0.75rem; font-size: 0.875rem; }
+.rodape a { color: rgb(255 255 255 / 0.8); text-underline-offset: 3px; }
+@media (hover: hover) { .rodape a:hover { color: #fff; } }
 .rodape__autoria { margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid rgb(255 255 255 / 0.1); font-size: 0.8125rem; color: rgb(255 255 255 / 0.55); }
 
 /* 17. IMAGEM AMPLIADA ------------------------------------------------------ */
