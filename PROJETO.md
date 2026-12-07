@@ -1,7 +1,5 @@
 # Ficha do projeto
 
-> **Para a desenvolvedora:** preencha todos os campos antes da entrega e apague as instruções entre `<!-- -->`. Nenhum campo deve conter dados de outros clientes, valores do serviço prestado ou informações internas da operação. Depois de preenchido, não deve restar nenhum `PREENCHER` nem `PENDENTE` neste arquivo.
->
 > **Para o Claude:** este arquivo é a fonte de verdade sobre a marca e o projeto. Leia-o no início de toda conversa. Se algo aqui contradisser uma suposição sua, vale o que está aqui. Itens marcados como `PENDENTE` ainda aguardam confirmação da cliente: não os trate como definitivos.
 
 ## 1. Cliente e produto
@@ -34,8 +32,8 @@
 
 | Pasta em `site/` | Endereço | Objetivo | Criada a partir de | Situação |
 |---|---|---|---|---|
-| `site/politica-de-privacidade/` e `site/termos-de-uso/` | PENDENTE (domínio a definir) + `/politica-de-privacidade/` e `/termos-de-uso/` | Documentos legais (páginas simples, estilo próprio) | criadas do zero | Rascunho, em aprovação |
-| `site/` (raiz) | PENDENTE (domínio a definir) | Venda do e-book "Especialista em Seguro de Vida" | `biblioteca/esqueleto` | 3ª versão: segue o template validado da cliente (estrutura, ordem das seções e copy), adaptado ao e-book; as versões anteriores estão no histórico do Git; rascunho, em aprovação |
+| `site/politica-de-privacidade/` e `site/termos-de-uso/` | https://pontodevirada.live/politica-de-privacidade/ e https://pontodevirada.live/termos-de-uso/ | Documentos legais (páginas simples, estilo próprio) | criadas do zero | Aprovadas; entram no ar com o domínio |
+| `site/` (raiz) | https://pontodevirada.live/ | Venda do e-book "Especialista em Seguro de Vida" | `biblioteca/esqueleto` | 3ª versão: segue o template validado da cliente (estrutura, ordem das seções e copy), adaptado ao e-book; as versões anteriores estão no histórico do Git; aprovada; entra no ar com o domínio |
 
 ## 4. Checkout e preços
 
@@ -70,9 +68,9 @@
 - **Atenção (diferente de `guia/05-publicar.md`):** a Hostinger copia o projeto **inteiro** para `public_html`, não só a pasta `site`. O arquivo `.htaccess` na raiz do projeto faz o domínio mostrar só o conteúdo de `site/` e esconde o resto (testado em Apache; conferir no ar após a primeira publicação: `/PROJETO.md` e `/CLAUDE.md` devem dar erro 404). **Não apague nem mova o `.htaccess`.**
 - **Pasta publicada:** `site`
 - **Branch publicada:** `main`
-- **Domínio:** PENDENTE.
-- **Onde o domínio foi registrado e onde está o DNS:** PENDENTE.
-- **Quem acessa essas contas:** PENDENTE.
+- **Domínio:** pontodevirada.live
+- **Onde o domínio foi registrado e onde está o DNS:** Hostinger (registro e DNS na conta da cliente). Como o site fica na própria Hostinger, não é preciso apontar DNS manualmente.
+- **Quem acessa essas contas:** a cliente (Hostinger e GitHub, usuário `rafasantos1414`, dona do projeto).
 
 ## 7. Direitos de uso de imagens, fontes e ícones
 
@@ -86,11 +84,11 @@
 ## 8. Observações e restrições
 
 - **Promessa principal (validar com a cliente):** o título "altas comissões, mesmo começando do zero" é promessa de ganho e pode ser barrado ou restringido em plataformas de anúncio; o público declarado são corretores já habilitados. Mantido conforme a copy até a cliente decidir.
-- **Seções do template não usadas (a pedido da cliente):** comparação de preço e depoimentos foram removidas. Marcados na página com a etiqueta "Prévia · espaço reservado".
+- **Seções do template não usadas (a pedido da cliente):** comparação de preço e depoimentos foram removidas.
 - **Seção "O problema" da copy:** não entrou, porque o template não tem essa seção.
 - **Seção sobre a especialista:** omitida até haver biografia e foto reais confirmadas. Não citar a MAG Seguros sem autorização.
 - **Entrega do material:** a página diz "no e-mail cadastrado", conforme o FAQ da copy. PENDENTE confirmar com a cliente.
 - **Correções de copy aplicadas (autorizadas):** FAQ "vitalício" virou "Vitalício." e foram removidos caracteres invisíveis; os dois pontos depois de "organizado em 4 blocos" viraram ponto, porque os blocos aparecem na seção seguinte.
 - **Títulos de seção adaptados (autorizado):** "Para quem é o e-book", "O que você recebe", "O que você aprende", "Perguntas frequentes".
 - **Rodapé:** links para Política de Privacidade e Termos de Uso; identificação da responsável (Aline Rafaela de Oliveira Santos, CPF, e-mail alinerafaela2318@gmail.com), exigida no comércio eletrônico (Decreto 7.962/2013). PENDENTE: endereço físico para contato, se a cliente quiser informar.
-- **Indexação:** a página está com `noindex, nofollow` (etapa de aprovação). `canonical`, `og:url` e `og:image` com endereço completo serão preenchidos quando houver domínio.
+- **Indexação:** liberada para buscadores na entrega (sem `noindex`). `canonical`, `og:url` e `og:image` apontam para https://pontodevirada.live/.

@@ -1,20 +1,10 @@
-<!--
-  README PADRÃO DE ENTREGA
-  Cada campo [PREENCHER] deve ser substituído antes da entrega; as instruções
-  em comentário HTML (como esta) não aparecem no GitHub e devem ser apagadas.
-  Como preencher cada campo: desenvolvimento/PROCESSO.md, seção "README final".
-  Não inclua links inexistentes, capturas que não existam nem selos decorativos.
--->
+# Especialista em Seguro de Vida
 
-# [PREENCHER: nome do produto]
+Landing page de venda do e-book "Especialista em Seguro de Vida", de Rafaela Santos. Para corretores que querem vender seguro de vida com segurança: coberturas explicadas, cálculo do capital segurado com exemplos resolvidos e abordagem consultiva. O objetivo da página é levar o visitante à compra do e-book (com 3 bônus) pelo checkout da Hubla.
 
-[PREENCHER: descrição da landing page em 2–3 frases — para quem é, o que oferece e o objetivo da página.]
+![Captura de tela da landing page](guia/img/captura.jpg)
 
-<!-- PREENCHER: captura de tela da página final. Salve o arquivo em guia/img/captura.png
-     e troque esta linha por:  ![Captura de tela da landing page](guia/img/captura.png)  -->
-[PREENCHER: captura de tela da página final]
-
-**Página no ar:** [PREENCHER: endereço final da página]
+**Página no ar:** https://pontodevirada.live/
 
 ## Como usar este projeto
 
@@ -46,7 +36,7 @@ Primeira vez por aqui? Peça: **"Me explique como começar."**
 
 HTML5, CSS3 e JavaScript puro. Sem frameworks, sem banco de dados, sem etapa de build. Funciona em qualquer hospedagem de sites estáticos.
 
-Hospedagem: [PREENCHER: serviço de hospedagem]
+Hospedagem: Hostinger (publicação automática a partir da versão principal do projeto).
 
 ## Estrutura de arquivos
 
