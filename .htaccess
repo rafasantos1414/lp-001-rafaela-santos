@@ -1,0 +1,20 @@
+# Hospedagem Hostinger (integração Git): a Hostinger copia o projeto INTEIRO para public_html.
+# Este arquivo faz o domínio mostrar só a pasta site/ e esconde o resto
+# (CLAUDE.md, PROJETO.md, guia/, biblioteca/, .git…), que não deve ficar público.
+# Não apague nem mova este arquivo. Veja PROJETO.md, seção "Hospedagem e domínio".
+
+Options -Indexes
+DirectoryIndex index.html
+
+RewriteEngine On
+
+# Pasta de página sem a barra final (ex.: /termos-de-uso): redireciona para /termos-de-uso/
+RewriteCond %{REQUEST_URI} !^/site/
+RewriteCond %{DOCUMENT_ROOT}/site%{REQUEST_URI} -d
+RewriteRule ^(.*[^/])$ /$1/ [R=301,L]
+
+# Tudo o que não começa por /site/ é servido de dentro de site/.
+# Ex.: dominio.com.br/ → site/index.html; dominio.com.br/termos-de-uso/ → site/termos-de-uso/
+# Um arquivo fora de site/ (como /PROJETO.md) vira /site/PROJETO.md, que não existe: 404.
+RewriteCond %{REQUEST_URI} !^/site/
+RewriteRule ^(.*)$ /site/$1 [L]

@@ -66,7 +66,8 @@
 
 ## 6. Hospedagem e domínio
 
-- **Serviço de hospedagem:** PENDENTE. A cliente indicou preferência por domínio e hospedagem na Hostinger; conferir como a publicação automática a partir da `main` funciona lá antes do go-live (`guia/05-publicar.md`).
+- **Serviço de hospedagem:** Hostinger, na conta da cliente (decisão da cliente). Publicação pela integração Git da Hostinger (painel → Websites → Manage site → Advanced → Git; doc oficial: https://www.hostinger.com/support/1583302-how-to-deploy-a-git-repository-in-hostinger/): repositório deste projeto, branch `main`, diretório `public_html`, publicação automática a cada alteração na `main`.
+- **Atenção (diferente de `guia/05-publicar.md`):** a Hostinger copia o projeto **inteiro** para `public_html`, não só a pasta `site`. O arquivo `.htaccess` na raiz do projeto faz o domínio mostrar só o conteúdo de `site/` e esconde o resto (testado em Apache; conferir no ar após a primeira publicação: `/PROJETO.md` e `/CLAUDE.md` devem dar erro 404). **Não apague nem mova o `.htaccess`.**
 - **Pasta publicada:** `site`
 - **Branch publicada:** `main`
 - **Domínio:** PENDENTE.
