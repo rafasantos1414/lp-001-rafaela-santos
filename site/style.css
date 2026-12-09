@@ -247,9 +247,7 @@ p { text-wrap: pretty; }
 
 /* 13. GARANTIA ------------------------------------------------------------- */
 .garantia { padding-block: var(--espaco-secao); }
-.selo-garantia { display: grid; place-items: center; align-content: center; width: clamp(9rem, 7rem + 8vw, 12rem); aspect-ratio: 1; margin: 0 auto 2rem; border-radius: 50%; background: radial-gradient(circle, var(--ouro-claro), var(--ouro) 60%, #9c7b17); color: var(--azul-900); box-shadow: 0 0 0 6px rgb(201 162 39 / 0.25), 0 0 0 1px rgb(255 255 255 / 0.4) inset; }
-.selo-garantia__n { font-size: clamp(3.5rem, 2.5rem + 4vw, 5rem); font-weight: 800; line-height: 0.9; }
-.selo-garantia__t { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.12em; line-height: 1.3; }
+.selo-garantia { display: block; width: clamp(10rem, 8rem + 8vw, 13rem); height: auto; margin: 0 auto 2rem; font-family: inherit; filter: drop-shadow(0 1rem 1.5rem rgb(0 0 0 / 0.45)) drop-shadow(0 0 2rem rgb(201 162 39 / 0.18)); }
 .garantia .titulo { margin-bottom: 1.5rem; }
 .garantia__intro { font-size: 1.125rem; color: var(--texto-claro-suave); }
 .garantia .lista-check { max-width: 26rem; margin: 1.25rem auto 0; font-size: 1.0625rem; }
